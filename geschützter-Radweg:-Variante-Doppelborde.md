@@ -1,5 +1,3 @@
-## **geschützter Radweg: Variante Doppelborde**
-
 <div style="text-align:center">
 <img src="https://user-images.githubusercontent.com/50057640/74939995-169f8c00-53f1-11ea-9d46-5f9bb7a0bb33.jpg" height="400">
 </div>
