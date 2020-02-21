@@ -8,4 +8,4 @@ Literaturempfehlungen:
 
 [Das wissen wir über Tempolimits](https://www.quarks.de/technik/mobilitaet/faq-tempolimits/)
 
-###### _Abb.1 Wolfhagen in Nordhessen: Beginn 30er Zone in der Altstadt. Image Credits: [QIMBY](https://qimby.net/image/494/wolfhagen-in-nordhessen-beginn-30er-zone-in-der-altstadt) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_
+###### _Abb.1: Wolfhagen in Nordhessen: Beginn 30er Zone in der Altstadt. Image Credits: [QIMBY](https://qimby.net/image/494/wolfhagen-in-nordhessen-beginn-30er-zone-in-der-altstadt) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_
