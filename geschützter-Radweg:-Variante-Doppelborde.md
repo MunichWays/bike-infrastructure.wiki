@@ -7,4 +7,4 @@ Literaturempfehlungen:
 
 [ADFC Positionspapier geschützte Radwege](https://www.adfc.de/artikel/adfc-positionspapier-geschuetzte-radfahrstreifen/)
 
-###### _Abb.1 Nebenstraße bei Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
+###### _Abb.1: Nebenstraße bei Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
