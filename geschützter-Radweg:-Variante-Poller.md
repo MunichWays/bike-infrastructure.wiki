@@ -3,7 +3,7 @@
 </p>
 Je nach vorhandenem Platz. Von nachgebenden Stehauf-Leitpfosten, niedrigen Halbkreisen bis zu Grünstreifen ist vieles möglich. Eine gute Lösung sind Breitborde mit niedrigen betonpollern. 
 <br><br>
-Mehr info:
+Literaturempfehlungen:
 
 [ADFC Positionspapier geschützte Radwege](https://www.adfc.de/artikel/adfc-positionspapier-geschuetzte-radfahrstreifen/)
 
