@@ -7,5 +7,5 @@ Ideal für effektive Verkehrsberuhigung in schmalen Fahrradstraßen mit erlaubte
 <img src="https://user-images.githubusercontent.com/50057640/75040318-bc6afd80-54ba-11ea-933b-b2925b765253.JPG" height="305">
 </p>
 
-###### _Abb.1: Dreiviertelinsel-Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
-###### _Abb.2: Birnauer Straße. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
+###### _Abb.1: Dreiviertelinsel, Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
+###### _Abb.2: Birnauer Straße, München. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
