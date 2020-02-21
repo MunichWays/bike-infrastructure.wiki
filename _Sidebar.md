@@ -3,3 +3,4 @@
 * [geschützter Radweg: Variante Poller](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gesch%C3%BCtzter-Radweg:-Variante-Poller)
 * [getrennt von Kfz und Fußgängerverkehr](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/getrennt-von-Kfz--und-Fu%C3%9Fg%C3%A4ngerverkehr)
 * [Tempo 30](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Tempo-30)
+* [farbige Markierungen](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/farbige-Markierungen---durchgehend-eingef%C3%A4rbte-Oberfl%C3%A4che)
