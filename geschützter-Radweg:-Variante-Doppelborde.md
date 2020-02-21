@@ -3,6 +3,7 @@
 </p>
 Durch Trennelemente sowie eine markierte Schutzzone von den Fahr- und Parkspuren des Autoverkehrs abgegrenzt. Je nach vorhandenem Platz. Von nachgebenden Stehauf-Leitpfosten, niedrigen Halbkreisen bis zu Grünstreifen ist vieles möglich. Eine gute Lösung sind Breitborde mit niedrigen Betonpollern. 
 <br><br>
+Literaturempfehlungen:
 
 [ADFC Positionspapier geschützte Radwege](https://www.adfc.de/artikel/adfc-positionspapier-geschuetzte-radfahrstreifen/)
 
