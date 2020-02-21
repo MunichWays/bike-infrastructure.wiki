@@ -2,3 +2,4 @@
 * [geschützter Radweg: Variante Doppelborde](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gesch%C3%BCtzter-Radweg:-Variante-Doppelborde)
 * [geschützter Radweg: Variante Poller](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gesch%C3%BCtzter-Radweg:-Variante-Poller)
 * [getrennt von Kfz und Fußgängerverkehr](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/getrennt-von-Kfz--und-Fu%C3%9Fg%C3%A4ngerverkehr)
+* [Tempo 30](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Tempo-30)
