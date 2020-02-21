@@ -16,5 +16,5 @@ ein Beispiel für eine Kreuzung:
 </p>
 
 ###### _Abb.1: unverparkbare Einmündung, Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
-###### _Abb.2: Riesenfeldstraße, München, Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
-###### _Abb.2: Augustenstraße-Zieblandstraße, München, Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
+###### _Abb.2: Riesenfeldstraße, München. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
+###### _Abb.2: Augustenstraße-Zieblandstraße, München. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
