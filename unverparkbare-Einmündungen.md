@@ -10,8 +10,7 @@ Im Bild unten (Riesenfeldstraße, München) wurden ehemalige Parkplätze durch P
 <img src="https://user-images.githubusercontent.com/50057640/75046771-01486180-54c6-11ea-8ad5-7a54417c3a68.jpg" height="305">
 </p>
 ein Beispiel für eine Kreuzung:
-<br>
-
+<br><br>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/75047339-e2969a80-54c6-11ea-9fc9-cfb7d3604f65.jpg" height="400">
 </p>
