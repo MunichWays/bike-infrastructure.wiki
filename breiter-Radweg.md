@@ -3,5 +3,4 @@
 </p>
 In München, wie in Kopenhagen, mindestens 2,30 Meter an Hauptstraßen.
 
-
 ###### _Abb.1: Die Lonnekerspoorlaan mit einer breiten Busspur und einem breiten Radweg quert Enschede Roombeek (NL). Image Credits: [QIMBY](https://qimby.net/image/488/die-lonnekerspoorlaan-mit-einer-breiten-busspur-und-einem-breiten-radweg-quert-enschede-roombeek-nl) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
