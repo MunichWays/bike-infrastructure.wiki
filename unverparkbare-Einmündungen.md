@@ -9,7 +9,7 @@ Im Bild unten (Riesenfeldstraße, München) wurden ehemalige Parkplätze durch P
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/75046771-01486180-54c6-11ea-8ad5-7a54417c3a68.jpg" height="305">
 </p>
-ein weiteres Beispiel:
+ein Beispiel für eine Kreuzung:
 <br>
 
 <p align="center">
