@@ -9,3 +9,4 @@
 
 **2. Durchgängiges und leistungsfähiges Rad-Vorrangnetz**
 * [ebener Radweg](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/ebener-Radweg)
+* [Dreiviertelinsel](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Dreiviertelinsel)
