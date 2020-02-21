@@ -3,4 +3,4 @@
 </p>
 Belag und Übergänge sind durchgehend eben. Querung von Nebenstraßen oder Ein- und Ausfahrten ohne Höhenveränderung
 
-###### _Abb.1 Willi-Gebhardt-Ufer-Biedersteinkanal. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
+###### _Abb.1: Willi-Gebhardt-Ufer-Biedersteinkanal. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
