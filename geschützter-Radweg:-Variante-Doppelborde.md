@@ -1,13 +1,13 @@
 <p align="left">
 <img align="left" src="https://user-images.githubusercontent.com/50057640/74939995-169f8c00-53f1-11ea-9d46-5f9bb7a0bb33.jpg" height="300">
-Je nach vorhandenem Platz. Von nachgebenden Stehauf-Leitpfosten, niedrigen Halbkreisen bis zu Grünstreifen ist vieles möglich. 
-ADFC Positionspapier geschützte Radwege: 
-https://www.adfc.de/artikel/adfc-positionspapier-geschuetzte-radfahrstreifen/
+Durch Trennelemente sowie eine markierte Schutzzone von den Fahr- und Parkspuren des Autoverkehrs abgegrenzt. Verschiedene Varianten, je nach vorhandenem Platz. 
 
-Eine gute Lösung sind Breitborde mit niedrigen betonpollern. 
+[ADFC Positionspapier geschützte Radwege](https://www.adfc.de/artikel/adfc-positionspapier-geschuetzte-radfahrstreifen/)
+
+Je nach vorhandenem Platz. Von nachgebenden Stehauf-Leitpfosten, niedrigen Halbkreisen bis zu Grünstreifen ist vieles möglich. Eine gute Lösung sind Breitborde mit niedrigen Betonpollern. 
 </p>
 
-###### _Bild: credits: [quimby](https://qimby.net/image/1140/darmstadt-geschutzter-radfahrstreifen-rheinstrasse). Lizenz: Creative Commons CC0 1.0 Universell-Lizenz _
+###### _Nebenstraße bei Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
 
 
 
