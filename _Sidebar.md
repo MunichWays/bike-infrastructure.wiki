@@ -20,3 +20,4 @@
 * [Vorfahrt](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Vorfahrt)
 * [gleichberechtigte Ampelschaltung](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gleichberechtigte-Ampelschaltung)
 * [grüne Welle](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gr%C3%BCne-Welle)
+* [Bremsschwellen](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Bremsschwellen)
