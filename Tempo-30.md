@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://user-images.githubusercontent.com/50057640/75026793-d4805400-549d-11ea-8ad0-226c4ed0a7cf.JPG" height="400" align="middle">
+<img src="https://user-images.githubusercontent.com/50057640/75026793-d4805400-549d-11ea-8ad0-226c4ed0a7cf.JPG" height="400">
 </p>
 Untersuchungen aus der Schweiz haben gezeigt, dass die Unfallzahlen nach Einführung von Tempo 30 um 20 Prozent zurück gingen, die Zahl der Verletzten nahm sogar um 50 Prozent ab. 
 Bei mehr Tempo 30 erhöht sich das SicherheitsGEFÜHL: das macht es für mehr Menschen attraktiv, zu Fuß zu gehen oder aufs Fahrrad zu steigen 
