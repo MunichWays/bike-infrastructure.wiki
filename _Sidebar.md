@@ -6,3 +6,6 @@
 * [farbige Markierungen](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/farbige-Markierungen---durchgehend-eingef%C3%A4rbte-Oberfl%C3%A4che)
 * [breiter Radweg](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/breiter-Radweg)
 * [Abstützhilfen](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Abst%C3%BCtzhilfen)
+
+**2. Durchgängiges und leistungsfähiges Rad-Vorrangnetz**
+* [ebener Radweg](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/ebener-Radweg)
