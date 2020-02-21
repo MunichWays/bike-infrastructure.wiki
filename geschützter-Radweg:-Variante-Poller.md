@@ -7,4 +7,4 @@ Literaturempfehlungen:
 
 [ADFC Positionspapier geschützte Radwege](https://www.adfc.de/artikel/adfc-positionspapier-geschuetzte-radfahrstreifen/)
 
-###### _Abb.1: Darmstadt, geschützter Radfahrstreifen Rheinstraße. Image Credits: [quimby](https://qimby.net/image/1140/darmstadt-geschutzter-radfahrstreifen-rheinstrasse) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
+###### _Abb.1: Darmstadt, geschützter Radfahrstreifen Rheinstraße. Image Credits: [QIMBY](https://qimby.net/image/1140/darmstadt-geschutzter-radfahrstreifen-rheinstrasse) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
