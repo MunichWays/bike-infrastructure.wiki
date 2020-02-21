@@ -12,3 +12,4 @@
 * [Dreiviertelinsel](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Dreiviertelinsel)
 * [leichte Kurve](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/leichte-Kurve)
 * [Brücke](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Br%C3%BCcke)
+* [Schranke](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Schranke)
