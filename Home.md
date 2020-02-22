@@ -1,1 +1,1 @@
-Welcome to the Fahrradinfrastruktur-Elemente wiki!
+:point_right: Sidebar
