@@ -8,9 +8,7 @@ Durch Trennelemente sowie eine markierte Schutzzone von den Fahr- und Parkspuren
 <br><br>
 Literaturempfehlungen:
 
-<a href="https://www.adfc.de/artikel/adfc-positionspapier-geschuetzte-radfahrstreifen" target="_blank">ADFC Positionspapier geschützte Radwege</a>
-
-[ADFC Positionspapier geschützte Radwege](https://www.adfc.de/artikel/adfc-positionspapier-geschuetzte-radfahrstreifen/ about:blanc)
+<a href="https://www.adfc.de/artikel/adfc-positionspapier-geschuetzte-radfahrstreifen">ADFC Positionspapier geschützte Radwege</a>
 
 ###### _Abb.1: Nebenstraße bei Amsterdam. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
 ###### _Abb.2: Leopoldstraße in München. Image Credits: [ADFC München](https://www.adfc-muenchen.de/) Lizenz: CC0 1.0 Universal_
