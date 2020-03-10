@@ -12,9 +12,13 @@ Im Bild unten (Riesenfeldstraße, München) wurden ehemalige Parkplätze durch P
 ein Beispiel für eine Kreuzung:
 <br><br>
 <p align="center">
+<img src="https://user-images.githubusercontent.com/50057640/76320824-7cd94980-62e1-11ea-882f-01e8b2c85d35.jpg" height="400">
+</p>
+
+<p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/75047339-e2969a80-54c6-11ea-9fc9-cfb7d3604f65.jpg" height="400">
 </p>
 
 ###### _Abb.1: unverparkbare Einmündung, Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
 ###### _Abb.2: Riesenfeldstraße, München. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
-###### _Abb.2: Augustenstraße-Zieblandstraße, München. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
+###### _Abb.3-4: Augustenstraße-Zieblandstraße, München. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
