@@ -22,3 +22,7 @@
 * [gleichberechtigte Ampelschaltung](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gleichberechtigte-Ampelschaltung)
 * [grüne Welle](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gr%C3%BCne-Welle)
 * [Bremsschwellen](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Bremsschwellen)
+
+
+**4. Bedarfsgerechte, flächendeckende und sichere Fahrradabstellmöglichkeiten**
+* [Fahrradständer](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradst%C3%A4nder)
