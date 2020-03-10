@@ -26,3 +26,4 @@
 
 **4. Bedarfsgerechte, flächendeckende und sichere Fahrradabstellmöglichkeiten**
 * [Fahrradständer](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradst%C3%A4nder)
+* [Fahrradgarage](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradgarage)
