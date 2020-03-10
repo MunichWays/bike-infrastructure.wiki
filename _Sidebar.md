@@ -31,4 +31,4 @@
 
 **5. Eine Flächeneffiziente und sozial gerechte Aufteilung des öffentlichen Raums**
 * [Fahrradstraße](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradstra%C3%9Fe)
-* [Einbahnstraße](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradstra%C3%9Fe)
+* [Einbahnstraße](https://github.com/MunichWays/bike-infrastructure/wiki/%C3%96ffnung-einer-Einbahnstra%C3%9Fe-f%C3%BCr-Fahrradfahrer)
