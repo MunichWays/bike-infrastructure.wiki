@@ -28,3 +28,7 @@
 * [Fahrradständer](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradst%C3%A4nder)
 * [überdachte Abstellanlage](https://github.com/MunichWays/bike-infrastructure/wiki/%C3%BCberdachte-Abstellanlage)
 * [Fahrradgarage](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradgarage)
+
+**5. Eine Flächeneffiziente und sozial gerechte Aufteilung des öffentlichen Raums**
+* [Fahrradstraße](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradstra%C3%9Fe)
+* [Einbahnstraße](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradstra%C3%9Fe)
