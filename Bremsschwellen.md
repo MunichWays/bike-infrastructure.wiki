@@ -5,6 +5,6 @@ Eine quer zur Fahrtrichtung angeordnete bauliche Erhebung auf der Fahrbahn, die 
 
 Literaturempfehlungen:
 
-[NACTO](https://nacto.org/publication/urban-street-design-guide/street-design-elements/vertical-speed-control-elements/)
+[NACTO, Vertical Speed Control Elements](https://nacto.org/publication/urban-street-design-guide/street-design-elements/vertical-speed-control-elements/)
 
 ###### _Abb.1: BremsschwellenSchulstrasse, Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
