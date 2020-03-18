@@ -1,9 +1,8 @@
-Lass Dich inspirieren von unseren Beispielen
-
-![Beispiele](https://www.munichways.com/wp-content/uploads/2020/03/Infra-Beispiele.jpg)
-
 # Dein Fahrrad, Dein Bezirk
 Lass Dich inspirieren von unseren Beispielen.
+<p align="center">
+<img src="https://www.munichways.com/wp-content/uploads/2020/03/Infra-Beispiele.jpg" height="450">
+</p>
 
 <p align="center">
 <img src="https://www.munichways.com/wp-content/uploads/2020/02/Herzog-Heinrich-Stra%C3%9Fe_breiter-Gehweg-gr%C3%BCnefleche.jpg" height="450">
