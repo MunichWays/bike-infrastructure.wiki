@@ -1,3 +1,7 @@
+<p align="right">
+<img src="https://www.munichways.com/wp-content/uploads/2019/02/Logo_Munichways_150.jpg" height="70">
+</p>
+
 **1. Sichere, breite und komfortable Radverkehrsanlagen**
 * [geschützter Radweg: Variante Doppelborde](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gesch%C3%BCtzter-Radweg:-Variante-Doppelborde)
 * [geschützter Radweg: Variante Poller](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gesch%C3%BCtzter-Radweg:-Variante-Poller)
