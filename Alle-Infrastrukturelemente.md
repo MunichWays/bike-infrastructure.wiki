@@ -26,6 +26,7 @@ Lass Dich inspirieren von unseren Beispielen.
 * [leichte Kurve](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/leichte-Kurve)
 * [Brücke](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Br%C3%BCcke)
 * [Schranke](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Schranke)
+* [Vorfahrt](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Vorfahrt)
 
 <p align="left">
 <img src="https://user-images.githubusercontent.com/50057640/75039525-297d9380-54b9-11ea-9fc2-1ea14b8e992f.jpg" height="150">
@@ -35,7 +36,6 @@ Lass Dich inspirieren von unseren Beispielen.
 * [unverparkbare Einmündungen](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/unverparkbare-Einm%C3%BCndungen)
 * [Kreisverkehr mit Radverkehrsführung](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Kreisverkehr-mit-Radverkehrsf%C3%BChrung)
 * [vorgezogene Aufstellfläche](https://github.com/MunichWays/bike-infrastructure/wiki/vorgezogene-Aufstellfl%C3%A4che)
-* [Vorfahrt](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Vorfahrt)
 * [gleichberechtigte Ampelschaltung](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gleichberechtigte-Ampelschaltung)
 * [grüne Welle](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gr%C3%BCne-Welle)
 * [Bremsschwellen](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Bremsschwellen)
