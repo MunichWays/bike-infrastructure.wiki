@@ -17,12 +17,12 @@
 * [leichte Kurve](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/leichte-Kurve)
 * [Brücke](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Br%C3%BCcke)
 * [Schranke](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Schranke)
+* [Vorfahrt](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Vorfahrt)
 
 **3. Sichere, komfortable und stressfreie Kreuzungen und Einmündungen**
 * [unverparkbare Einmündungen](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/unverparkbare-Einm%C3%BCndungen)
 * [Kreisverkehr mit Radverkehrsführung](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Kreisverkehr-mit-Radverkehrsf%C3%BChrung)
 * [vorgezogene Aufstellfläche](https://github.com/MunichWays/bike-infrastructure/wiki/vorgezogene-Aufstellfl%C3%A4che)
-* [Vorfahrt](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Vorfahrt)
 * [gleichberechtigte Ampelschaltung](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gleichberechtigte-Ampelschaltung)
 * [grüne Welle](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gr%C3%BCne-Welle)
 * [Bremsschwellen](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Bremsschwellen)
