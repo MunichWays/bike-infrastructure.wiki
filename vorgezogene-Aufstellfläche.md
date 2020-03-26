@@ -5,7 +5,7 @@
 _"The bicycle boxes are meant to make bicyclists more visible to drivers, thereby reducing conflicts and crashes"_ (District Department of Transportation, 2012). 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/50057640/76311773-f6693b80-62d1-11ea-809e-4c6ef097f7dc.jpeg" height="400">
+<img src="https://user-images.githubusercontent.com/50057640/77649734-9f6a9400-6f6a-11ea-8259-b0608f68c799.jpg" height="400">
 </p>
 
 _“Im Aufstellbereich vor der Ampel sollen die Radfahrer im Blickfeld der Kraftfahrer stehen. Dazu dienen Haltlinien, die in Fahrtrichtung gesehen deutlich vor denen des Kfz-Verkehrs liegen.“_ (Stadt Münster, 2007)
@@ -21,7 +21,7 @@ Literaturempfehlungen:
 [NACTO, Global Street Design Guide](https://globaldesigningcities.org/publication/global-street-design-guide/)
 
 ###### _Abb.1: ARAS und Fahrradstraße in Bremen. Image Credits: [QIMBY](https://qimby.net/image/1496/aras-und-fahrradstrasse-in-bremen) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
-###### _Abb.2: Vorgezogene Haltelinie auf Radfahrstreifen in der Bismarckstraße in Mannheim 2017. Image Credits: [QIMBY](https://qimby.net/image/503/vorgezogene-haltelinie-auf-radfahrstreifen-in-der-bismarckstrasse-in-mannheim-2017) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
+###### _Abb.2: Vorgezogene Haltelinie auf Radfahrstreifen in der Bismarckstraße in Mannheim 2017. Original Image Credits: [QIMBY](https://qimby.net/image/503/vorgezogene-haltelinie-auf-radfahrstreifen-in-der-bismarckstrasse-in-mannheim-2017) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
 ###### _Text Quelle:_ 
 ###### _-Stadt Münster, A. f. (2007). Signale für den Radverkehr, Ein Leitfaden zurRadverkehrssignalisierung. Münster: Bundesministerium für Verkehr, Bau und Stadtentwicklung gefördert_
 ###### _-Nacto Urban Street Design Guide, National Association of City Transportation Officials NACTO, 2013_
