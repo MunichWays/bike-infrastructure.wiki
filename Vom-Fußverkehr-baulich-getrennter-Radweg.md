@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://user-images.githubusercontent.com/50057640/75024333-836e6100-5499-11ea-9087-5373045643bf.jpeg" height="400">
+<img src="https://user-images.githubusercontent.com/50057640/77640250-5dd1ed00-6f5a-11ea-9417-9aa6ee84ffbe.jpg" height="400">
 </p>
 
 Baulicher Radweg oder geschützter Radfahrstreifen.
