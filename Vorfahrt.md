@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://user-images.githubusercontent.com/50057640/75051149-a3b81300-54cd-11ea-8985-7a41b987693c.png" height="250">
+<img src="https://user-images.githubusercontent.com/50057640/77647266-64fef800-6f66-11ea-91b4-5c7df628ddf6.jpg" height="400">
 </p>
 
 * Vorrang und eine „Grüne Welle“ für den Radverkehr sollen zügiges Vorankommen ohne ständiges und anstrengendes Stopp & Go ermöglichen. 
@@ -14,3 +14,5 @@ Stopps sind für Radfahrende ein fundamentaler Unterschied im Vergleich zu 4-rä
 <img src="https://www.munichways.com/wp-content/uploads/2020/03/Aufkleber_MunichWays_wenig-stopps.png" height="250">
 </p>
 
+###### _Abb.1: Bevorrechtigte Fahrradstraße. Original Image Credits: [QIMBY](https://qimby.net/image/1483/bevorrechtigte-fahrradstrasse) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
+###### _Abb.2: Radler*innen lieben möglichst wenig Stopps Sticker. Image Credits: [Munichways](https://www.munichways.com/) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
