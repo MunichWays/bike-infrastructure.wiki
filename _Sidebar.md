@@ -27,7 +27,7 @@
 * [Radverkehrsführung im Kreisverkehr](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Kreisverkehr-mit-Radverkehrsf%C3%BChrung)
 * [vorgezogene Aufstellfläche](https://github.com/MunichWays/bike-infrastructure/wiki/vorgezogene-Aufstellfl%C3%A4che)
 * [Fahrradfreundliche Bremsschwellen](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Bremsschwellen)
-* [Aufstellfläche zum Linksabbiegen](xxx)
+* [Aufstellfläche zum Linksabbiegen](https://github.com/MunichWays/bike-infrastructure/wiki/Aufstellfl%C3%A4che-zum-Linksabbiegen)
 
 **4. Bedarfsgerechte, flächendeckende und sichere Fahrradabstellmöglichkeiten**
 * [Fahrradständer](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradst%C3%A4nder)
