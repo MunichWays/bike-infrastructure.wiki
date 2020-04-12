@@ -9,6 +9,9 @@ Eine quer zur Fahrtrichtung angeordnete bauliche Erhebung auf der Fahrbahn, die 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/76323161-9def6980-62e4-11ea-8c32-78b0200b6a85.jpg" height="400">
 </p>
+<p>
+<a href="https://fahrradfreundliches-neukoelln.de/blog/modale-filter" target="_blank">  Weiter Beispiele für modale Filter wie Bäume, Blumen oder Poller </a>
+</p>
 
 Literaturempfehlungen:
 
