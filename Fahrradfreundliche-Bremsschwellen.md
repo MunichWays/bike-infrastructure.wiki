@@ -1,6 +1,7 @@
 <p align="center">
-<img src="https://user-images.githubusercontent.com/50057640/76323088-831cf500-62e4-11ea-83ae-e16e58a2d043.jpg" height="400">
+<img src="https://www.stadtentwicklung.berlin.de/staedtebau/foerderprogramme/stadtumbau/fileadmin/_processed_/2/0/csm_1508kissen_buegel_ba_140ff0fb50.jpg" height="400">
 </p>
+[Die verkehrsberuhigte Lehrter Straße © Bezirksamt Mitte von Berli](https://www.stadtentwicklung.berlin.de/staedtebau/foerderprogramme/stadtumbau/Lehrter-Strasse-Verkehrsberuhigung.7386.0.html)
 
 Eine quer zur Fahrtrichtung angeordnete bauliche Erhebung auf der Fahrbahn, die zu einer Geschwindigkeitsdämpfung führt und damit zur Verkehrsberuhigung beitragen soll. 
 <p align="center">
