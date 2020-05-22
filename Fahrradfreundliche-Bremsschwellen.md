@@ -11,7 +11,7 @@ Die Ausgestaltung soll so erfolgen, dass auch Lastenräder oder Einsatzfahrzeuge
 </a></p>
 
 <p>
-<a href="https://fahrradfreundliches-neukoelln.de/blog/modale-filter" target="_blank">  Weiter Beispiele für modale Filter wie Bäume, Blumen oder Poller </a>
+<a href="https://fahrradfreundliches-neukoelln.de/blog/modale-filter" target="_blank">  Weitere Beispiele für modale Filter wie Bäume, Blumen oder Poller </a>
 </p>
 
 Literaturempfehlungen:
