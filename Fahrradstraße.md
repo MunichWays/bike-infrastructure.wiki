@@ -6,6 +6,8 @@ Fahrradstraßen sind dem Fahrradverkehr vorbehalten. Mit anderen Fahrzeugen dür
 <a href="https://fahrradfreundliches-neukoelln.de/blog/modale-filter" target="_blank">  Weiter Beispiele für modale Filter wie Bäume, Blumen oder Poller </a>
 </p>
 <p>
+**Fahrradzone:**
 Analog zu Tempo-30-Zonen können die Kommunen künftig Fahrradzonen einrichten. Hier sind nur Radfahrer erlaubt, außer ein Zusatzschild gibt die Zone auch für andere Verkehrsteilnehmer frei. Die Höchstgeschwindigkeit beträgt 30 km/h.
 </p>
+
 ###### _Abb.1: Mannheim Fahrradstrasse. Original Image Credits: [QIMBY](https://qimby.net/image/115/mannheim-fahrradstrasse) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
