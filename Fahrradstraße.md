@@ -7,6 +7,9 @@ Fahrradstraßen sind dem Fahrradverkehr vorbehalten. Mit anderen Fahrzeugen dür
 <p>
 <a href="https://fahrradfreundliches-neukoelln.de/blog/modale-filter" target="_blank">  Weiter Beispiele für modale Filter wie Bäume, Blumen oder Poller </a>
 </p>
+<p>
+Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende Verkehrsart ist oder dies alsbald zu erwarten ist. Weiterhin können nach den Richtlinien Fahrradstraßen nur dann eingesetzt werden, wenn die Belastung durch den motorisierten Verkehr bei bis zu 400 Kfz/h liegt.
+</p>
 
 **Fahrradzone:**
 Analog zu Tempo-30-Zonen können die Kommunen künftig Fahrradzonen einrichten. Hier sind nur Radfahrer erlaubt, außer ein Zusatzschild gibt die Zone auch für andere Verkehrsteilnehmer frei. Die Höchstgeschwindigkeit beträgt 30 km/h.
