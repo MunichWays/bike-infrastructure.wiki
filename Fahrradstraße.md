@@ -12,6 +12,10 @@ Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende 
 </p>
 
 **Fahrradzone:**
-Analog zu Tempo-30-Zonen können die Kommunen künftig Fahrradzonen einrichten. Hier sind nur Radfahrer erlaubt, außer ein Zusatzschild gibt die Zone auch für andere Verkehrsteilnehmer frei. Die Höchstgeschwindigkeit beträgt 30 km/h.
+
+Analog zu Tempo-30-Zonen können die Kommunen künftig Fahrradzonen einrichten. Hier sind nur Radfahrer erlaubt, außer ein Zusatzschild gibt die Zone auch für andere Verkehrsteilnehmer frei. Die Höchstgeschwindigkeit beträgt 30 km/h. Der Radverkehr darf weder gefährdet noch behindert werden.
+
+
+
 
 ###### _Abb.1: Mannheim Fahrradstrasse. Original Image Credits: [QIMBY](https://qimby.net/image/115/mannheim-fahrradstrasse) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
