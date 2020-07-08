@@ -2,7 +2,9 @@
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/77650054-2c155200-6f6b-11ea-8af8-d529016bb7cf.jpg" height="400">
-</p>
+
+###### _Abb.1: Mannheim Fahrradstrasse. Original Image Credits: [QIMBY](https://qimby.net/image/115/mannheim-fahrradstrasse) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
+
 Fahrradstraßen sind dem Fahrradverkehr vorbehalten. Mit anderen Fahrzeugen dürfen sie nur dort benutzt werden, wo dies durch Zusatzzeichen angezeigt ist. Häufig wird so der Verkehr anderer Fahrzeuge nur für Anlieger oder nur in einer Fahrtrichtung zugelassen (Einbahnstraße). Die Höchstgeschwindigkeit beträgt für alle Fahrzeuge 30 km/h. Das Nebeneinanderfahren mit Fahrrädern ist erlaubt. Kraftfahrer müssen gegebenenfalls ihre Geschwindigkeit verringern, um eine Behinderung oder Gefährdung von Radfahrern zu vermeiden.
 <p>
 <a href="https://fahrradfreundliches-neukoelln.de/blog/modale-filter" target="_blank">  Weiter Beispiele für modale Filter wie Bäume, Blumen oder Poller </a>
@@ -13,9 +15,9 @@ Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende 
 
 **Fahrradzone:**
 
+
+<p align="center">
+<img src="https://www.bmvi.de/SharedDocs/DE/Bilder/StV/stvo-novelle-5-fahrradzone.jpg?__blob=normal" height="200">
+</p>
+
 Analog zu Tempo-30-Zonen können die Kommunen künftig Fahrradzonen einrichten. Hier sind nur Radfahrer erlaubt, außer ein Zusatzschild gibt die Zone auch für andere Verkehrsteilnehmer frei. Die Höchstgeschwindigkeit beträgt 30 km/h. Der Radverkehr darf weder gefährdet noch behindert werden.
-
-
-
-
-###### _Abb.1: Mannheim Fahrradstrasse. Original Image Credits: [QIMBY](https://qimby.net/image/115/mannheim-fahrradstrasse) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
