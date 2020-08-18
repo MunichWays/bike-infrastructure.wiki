@@ -1,18 +1,25 @@
 <p align="center">
-<img src="https://www.munichways.com/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="450">
+<img src="https://www.munichways.com/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="500">
 </p>
-Ideal für effektive Verkehrsberuhigung in schmalen Fahrradstraßen mit erlaubter KFZ-Nutzung. Dabei werden Fahrradstraßen an einzelnen Stellen so verengt, dass Radfahrende immer noch beidseitig fahren können und der KFZ-Verkehr an diesen Stellen einspurig geführt wird. Bei breiteren Straßen können die Inseln auch als Mittelinsel angelegt werden, dabei wird lediglich enges überholen durch KFZ-Verkehr unterbunden.
+Dreiviertelinseln sind ideal für eine effektive Verkehrsberuhigung in schmalen Fahrradstraßen mit erlaubter KFZ-Nutzung. Dabei werden Fahrradstraßen an einzelnen Stellen so verengt, dass Radfahrende immer noch beidseitig fahren können und der KFZ-Verkehr an diesen Stellen einspurig oder kurvig geführt wird. Bei breiteren Straßen können die Inseln auch als Mittelinsel angelegt werden, dabei wird enges überholen durch KFZ-Verkehr unterbunden.
 <br><br>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/75039974-15866180-54ba-11ea-9826-d3f1c04efd3d.jpg" height="350">
 </p>
-<br><br>
+<br>
+Modale Filter sind alle verkehrsplanerischen und infrastrukturellen Elemente, die das Ziel haben, unerwünschte Verkehrsarten herauszufiltern, während den erwünschten Verkehrsarten der Durchgang ermöglicht wird.
+
+In der Verkehrsplanung ist meist der motorisierte Verkehr die unerwünschte Verkehrsart. Die Filterfunktion kann sich aber auch nur auf bestimmte Kraftfahrzeuge beziehen und beispielsweise den Busverkehr durchlassen.
+<br>
+<p>
+<a href="https://www.adfc.de/artikel/modale-filter-beruhigen-quartiere-und-schaffen-platz" target="_blank">  ADFC: modale Filter beruhigen Quartiere und schaffen Platz </a>
+<br>
+<a href="https://fahrradfreundliches-neukoelln.de/blog/modale-filter" target="_blank">  Weiter Beispiele aus Berlin für modale Filter wie Bäume, Blumen oder Poller </a>
+</p>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/75040318-bc6afd80-54ba-11ea-933b-b2925b765253.JPG" height="305">
 </p>
-<p>
-<a href="https://fahrradfreundliches-neukoelln.de/blog/modale-filter" target="_blank">  Weiter Beispiele für modale Filter wie Bäume, Blumen oder Poller </a>
-</p>
+
 
 ###### _Abb.1: Dreiviertelinsel, München, Pressburger-Strasse. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
 ###### _Abb.2: Dreiviertelinsel, Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
