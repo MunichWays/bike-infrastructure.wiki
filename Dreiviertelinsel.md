@@ -14,6 +14,6 @@ Ideal für effektive Verkehrsberuhigung in schmalen Fahrradstraßen mit erlaubte
 <a href="https://fahrradfreundliches-neukoelln.de/blog/modale-filter" target="_blank">  Weiter Beispiele für modale Filter wie Bäume, Blumen oder Poller </a>
 </p>
 
-###### _Abb.1: Dreiviertelinsel, Amsterdam, Pressburger-Strasse. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
+###### _Abb.1: Dreiviertelinsel, München, Pressburger-Strasse. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
 ###### _Abb.2: Dreiviertelinsel, Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
 ###### _Abb.3: Mittelinsel, München, Birnauer Straße. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
