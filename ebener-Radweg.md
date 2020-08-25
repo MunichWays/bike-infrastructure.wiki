@@ -10,7 +10,7 @@
 </p>
 
 * Wurzelfreier, ebener Belag ohne Schlaglöscher. Die Qualität und Instandhaltung der Beläge gewährleistet durchgehend ebene Fuß- und Radwege.  
-* fahrradfreundliche Pflastersteine. Denkmalgeschützte Straßen mit fahrradfreundlichen, ebenen Pflastersteinen  
+* fahrradfreundliche Pflastersteine. Denkmalgeschützte Straßen mit barrierefreien, ebenen Pflastersteinen  
 
 <p align="center">
 <img src="https://qimby.net/cache/5721e335/av56c62cd20866dc23d3e.jpeg" height="400">
