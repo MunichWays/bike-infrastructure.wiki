@@ -4,6 +4,11 @@
 
 * Belag und Übergänge sind durchgehend eben. 
 * Die Querung von Nebenstraßen oder Ein- und Ausfahrten ist ohne Höhenveränderung gestaltet. 
+
+<p align="center">
+<img src="https://www.munichways.com/wp-content/uploads/2019/09/H%C3%B6henausgleich_Nordradweg_Olympiapark-1.jpg" height="400">
+</p>
+
 * Wurzelfreier, ebener Belag ohne Schlaglöscher. 
 * fahrradfreundliche Pflastersteine
 
@@ -12,4 +17,5 @@
 </p>
 
 ###### _Abb.1: Wurzelfreier, ebener Radweg. Schwanthalerhöhe, München. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
-###### _Abb.2: https://qimby.net/image/909/abgeflachtes-altstadtpflaster-in-kopenhagen Lizenz: CC0 1.0 Universal_
+###### _Abb.2: Höhenausgleich Nordradweg Olympiapark, München. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
+###### _Abb.3: https://qimby.net/image/909/abgeflachtes-altstadtpflaster-in-kopenhagen Lizenz: CC0 1.0 Universal_
