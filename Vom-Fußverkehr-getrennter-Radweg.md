@@ -5,4 +5,9 @@
 Intuitive Wegeführung mit durchgehend eingefärbten Radwegen. Konfliktfrei durch klare Trennung vom Fußverkehr.
 <br>
 
-###### _Abb.1: Vondelpark Amsterdam, MunichWays, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
+<a href="https://www.mapillary.com/map/im/SpXxPDlwq0WHVGn5b2DJQY" target="_blank">
+<img src="https://www.munichways.com/img/Vom-Fußverkehr-getrennter-Radweg_Hildachstraße_2020-09-27.jpg" height="400"></a>
+
+
+###### _Abb.1: Vondelpark in Amsterdam, MunichWays, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
+###### _Abb.2: Hildachstraße in München, MunichWays/Mapillary 
