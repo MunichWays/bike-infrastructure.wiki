@@ -14,7 +14,7 @@
 
 **2. Durchgängiges und leistungsfähiges Rad-Vorrangnetz**
 * [ebener Radweg (wurzelfrei und ohne Bordsteinkanten)](https://github.com/MunichWays/bike-infrastructure/wiki/ebener-Radweg)
-* [Brücke für Fuß- und Fahrradverkehr](https://github.com/MunichWays/bike-infrastructure/wiki/Br%C3%BCcke-f%C3%BCr-Fu%C3%9F--und-Fahrradverkehr)
+* [Brücke für Fuß- und Fahrradverkehr](https://github.com/MunichWays/bike-infrastructure/wiki/Bruecke)
 * [Grüner Pfeil zum Rechtsabbiegen](https://github.com/MunichWays/bike-infrastructure/wiki/Gr%C3%BCner-Pfeil-zum-Rechtsabbiegen)
 * [Komfortable Kurven](https://github.com/MunichWays/bike-infrastructure/wiki/Komfortable-Kurven)
 * [grüne Welle](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gr%C3%BCne-Welle)
