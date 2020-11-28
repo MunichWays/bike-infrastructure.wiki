@@ -1,5 +1,5 @@
 <p align="right">
-<img src="https://www.munichways.com/wp-content/uploads/2019/02/Logo_Munichways_150.jpg" height="70">
+<img src="https://www.munichways.com/wp-content/uploads/2020/11/MunichWays_Logo_Web_72dpi.png" height="70">
 </p>
 
 
@@ -38,5 +38,5 @@
 **5. Eine Flächeneffiziente und sozial gerechte Aufteilung des öffentlichen Raums**
 * [Fahrradstraße](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradstra%C3%9Fe)
 * [Öffnung einer Einbahnstraße für Fahrräder](https://github.com/MunichWays/bike-infrastructure/wiki/%C3%96ffnung-einer-Einbahnstra%C3%9Fe-f%C3%BCr-Fahrradfahrer)
-* [Shared Space (gemeinsame Nutzung)](https://github.com/MunichWays/bike-infrastructure/wiki/Umlaufsperre)
+* [Umlaufsperre](https://github.com/MunichWays/bike-infrastructure/wiki/Umlaufsperre)
 * [Shared Space (gemeinsame Nutzung)](https://github.com/MunichWays/bike-infrastructure/wiki/Shared-Space-(gemeinsame-Nutzung))
