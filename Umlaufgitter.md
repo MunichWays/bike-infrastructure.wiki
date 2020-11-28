@@ -7,3 +7,5 @@ _Siehe auch Wikipedia https://de.wikipedia.org/wiki/Umlaufgitter#Mindestbreiten_
 <p align="center">
 <img src="https://www.munichways.com/img/infra/Poller-Radlfreundlich_20200918_Baesweiler_klein.jpg" height="400">
 </p>
+
+###### _Abb.1: Radlfreundliche Umlaufgitter in Baesweiler bei Aachen. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
