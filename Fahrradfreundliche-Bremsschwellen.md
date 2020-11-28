@@ -10,10 +10,6 @@ Die Ausgestaltung soll so erfolgen, dass auch Lastenräder oder Einsatzfahrzeuge
 <p  align="center"> <a href="https://www.stadtentwicklung.berlin.de/staedtebau/foerderprogramme/stadtumbau/Lehrter-Strasse-Verkehrsberuhigung.7386.0.html" target="_blank"> Die verkehrsberuhigte Lehrter Straße © Bezirksamt Mitte von Berlin
 </a></p>
 
-<p>
-<a href="https://fahrradfreundliches-neukoelln.de/blog/modale-filter" target="_blank">  Weitere Beispiele für modale Filter wie Bäume, Blumen oder Poller </a>
-</p>
-
 Literaturempfehlungen:
 
 [NACTO, Vertical Speed Control Elements](https://nacto.org/publication/urban-street-design-guide/street-design-elements/vertical-speed-control-elements/)
