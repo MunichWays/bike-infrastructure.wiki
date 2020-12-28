@@ -10,7 +10,5 @@
 
 <a href="https://www.mapillary.com/map/im/SpXxPDlwq0WHVGn5b2DJQY" target="_blank"> Link zu Mappilary Straßenansichten </a>
 
-###### _Abb.1/2: Hildachstraße in München, MunichWays/Mapillary
-
-Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
+_Abb.1/2: Hildachstraße in München, MunichWays/Mapillary, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
 
