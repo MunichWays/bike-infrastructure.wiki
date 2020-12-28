@@ -2,7 +2,7 @@
 <br>
 
 <p align="center">
-<img src="https://www.munichways.com/img/infa/vom-fussverkehr-getrennt_gruen.png" height="400">
+<img src="https://www.munichways.com/img/vom-fussverkehr-getrennt_gruen.png" height="400">
 </p>
 
 <a href="https://www.mapillary.com/map/im/SpXxPDlwq0WHVGn5b2DJQY" target="_blank">
