@@ -5,7 +5,7 @@
 <img src="https://www.munichways.com/img/vom-fussverkehr-getrennt_gruen.png" height="400">
 
 <a href="https://www.mapillary.com/map/im/SpXxPDlwq0WHVGn5b2DJQY" target="_blank">
-<img src="https://www.munichways.com/img/Vom-Fußverkehr-getrennter-Radweg_Hildachstraße_2020-09-27.jpg" height="400"></a>
+<img src="https://www.munichways.com/img/Vom-Fussverkehr-getrennter-Radweg_Hildachstraße_2020-09-27.png" height="400"></a>
 </p>
 
 <a href="https://www.mapillary.com/map/im/SpXxPDlwq0WHVGn5b2DJQY" target="_blank"> Link zu Mappilary Straßenansichten </a>
