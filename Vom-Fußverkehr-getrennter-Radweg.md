@@ -1,4 +1,4 @@
-Intuitive Wegeführung mit durchgehend eingefärbten Radwegen. Konfliktfrei durch klare Trennung vom Fußverkehr.
+**Intuitive Wegeführung mit durchgehend eingefärbten Radwegen. Konfliktfrei durch klare Trennung vom Fußverkehr.**
 <br>
 
 <a href="https://www.mapillary.com/map/im/SpXxPDlwq0WHVGn5b2DJQY" target="_blank">
