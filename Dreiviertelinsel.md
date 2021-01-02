@@ -14,7 +14,6 @@ In der Verkehrsplanung ist meist der motorisierte Verkehr die unerwünschte Verk
 <p>
 <a href="https://www.adfc.de/artikel/modale-filter-beruhigen-quartiere-und-schaffen-platz" target="_blank">  ADFC: modale Filter beruhigen Quartiere und schaffen Platz </a>
 <br>
-<a href="https://fahrradfreundliches-neukoelln.de/blog/modale-filter" target="_blank">  Weiter Beispiele aus Berlin für modale Filter wie Bäume, Blumen oder Poller </a>
 </p>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/75040318-bc6afd80-54ba-11ea-933b-b2925b765253.JPG" height="305">
