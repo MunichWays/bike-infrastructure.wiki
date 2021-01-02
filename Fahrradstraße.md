@@ -18,6 +18,9 @@ Baulich verkehrsberuhigte Fahrradstraßen werden durch modale Filter gestaltet, 
 <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dreiviertelinsel" target="_blank">  MunichWays: Beispiele Dreiviertelinsel </a>
 <br>
 </p>
+<p align="center">
+<img src="https://www.munichways.com/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="500">
+</p>
 
 **Fahrradzone:**
 
