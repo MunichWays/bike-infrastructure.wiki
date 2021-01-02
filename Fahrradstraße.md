@@ -11,6 +11,14 @@ Fahrradstraßen sind dem Fahrradverkehr vorbehalten. Mit anderen Fahrzeugen dür
 Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende Verkehrsart ist oder dies alsbald zu erwarten ist. Weiterhin können nach den Richtlinien Fahrradstraßen nur dann eingesetzt werden, wenn die Belastung durch den motorisierten Verkehr bei bis zu 400 Kfz/h liegt.
 </p>
 
+<p>
+Baulich verkehrsberuhigte Fahrradstraßen werden durch modale Filter gestaltet, wie Poller, Blumenkästen oder Dreiviertelinseln.
+<a href="https://www.adfc.de/artikel/modale-filter-beruhigen-quartiere-und-schaffen-platz" target="_blank">  ADFC: modale Filter beruhigen Quartiere und schaffen Platz </a>
+
+<a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dreiviertelinsel" target="_blank">  MunichWays: Beispiele Dreiviertelinsel </a>
+<br>
+</p>
+
 **Fahrradzone:**
 
 
