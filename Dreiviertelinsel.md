@@ -1,7 +1,7 @@
 <p align="center">
 <img src="https://www.munichways.com/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="500">
 </p>
-Dreiviertelinseln sind ideal für eine effektive Verkehrsberuhigung in schmalen Fahrradstraßen mit erlaubter KFZ-Nutzung. Dabei werden Fahrradstraßen an einzelnen Stellen so verengt, dass Radfahrende immer noch beidseitig fahren können und der KFZ-Verkehr an diesen Stellen einspurig oder kurvig geführt wird. Bei breiteren Straßen können die Inseln auch als Mittelinsel angelegt werden, dabei wird enges überholen durch KFZ-Verkehr unterbunden.
+Dreiviertelinseln sind ideal für eine effektive Verkehrsberuhigung in schmalen <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradstra%C3%9Fe">  Fahrradstraßen </a> mit erlaubter KFZ-Nutzung. Dabei werden Fahrradstraßen an einzelnen Stellen so verengt, dass Radfahrende immer noch beidseitig fahren können und der KFZ-Verkehr an diesen Stellen einspurig oder kurvig geführt wird. Bei breiteren Straßen können die Inseln auch als Mittelinsel angelegt werden, dabei wird enges überholen durch KFZ-Verkehr unterbunden.
 <br><br>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/75039974-15866180-54ba-11ea-9826-d3f1c04efd3d.jpg" height="350">
