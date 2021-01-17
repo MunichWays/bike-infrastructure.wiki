@@ -5,7 +5,9 @@ Dreiviertelinseln sind ideal für eine effektive Verkehrsberuhigung in schmalen 
 
 ### Dreiviertelinseln haben zwei Vorteile:
 1. im Vergleich zu einseitigen Fahrbahnverengungen, zum Beispiel durch Baumpflanzungen, müssen Radfahrende nicht in den Gegenverkehr einschwenken. Sie können geradeaus fahren, wodurch die gefühlte Sicherheit erhöht wird. Das kann die Akzeptanz einer Fahrradstraße erhöhen. Besonders für Eltern und deren Kinder oder für ältere Menschen kann es entscheidend bei der Verkehrsmittelwahl sein.
-2. Dreiviertelinseln brauchen vergleichsweise wenig Platz. Sie können an geeigneten Stellen punktuell aufgestellt werden und es müssen oft keine oder nur wenige Anwohnerparkplätze entfallen. Das erhöht die Akzeptanz bei den direkten Anliegern.     
+2. Dreiviertelinseln brauchen vergleichsweise wenig Platz. Sie können an geeigneten Stellen punktuell aufgestellt werden und es müssen oft keine oder nur wenige Anwohnerparkplätze entfallen. Das erhöht die Akzeptanz bei den direkten Anliegern.    
+
+Wie bei Pollern sollte die Mindestbreite 1,30 Meter betragen, damit Kinderanhänger und Lastenräder gefahrlos durchkommen.  
 <br><br>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/75039974-15866180-54ba-11ea-9826-d3f1c04efd3d.jpg" height="350">
