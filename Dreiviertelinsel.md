@@ -37,5 +37,5 @@ In der Verkehrsplanung ist meist der motorisierte Verkehr die unerwünschte Verk
 <a href="https://www.mapillary.com/map/im/LffInV9C7TocVIfrg0lFpQ" target="_blank"> <img src="https://images.mapillary.com/LffInV9C7TocVIfrg0lFpQ/thumb-2048.jpg" width=450></a>
 </p>
 
-###### _Abb.4: Mittelinsel, Göttingen, Image Credits: Mapillary. Lizenz: CC BY-SA 4.0_
+###### _Abb.4: Dreiviertelinsel, Göttingen, Image Credits: Mapillary. Lizenz: CC BY-SA 4.0_
 
