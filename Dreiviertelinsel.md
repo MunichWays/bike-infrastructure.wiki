@@ -22,14 +22,12 @@ In der Verkehrsplanung ist meist der motorisierte Verkehr die unerwünschte Verk
 <br>
 </p>
 <p align="center">
-<img src="https://user-images.githubusercontent.com/50057640/75040318-bc6afd80-54ba-11ea-933b-b2925b765253.JPG" height="305">
+<a href="https://www.mapillary.com/map/im/viU5gHEH4HPIu3hZmbv24w" target="_blank"> <img src="https://images.mapillary.com/viU5gHEH4HPIu3hZmbv24w/thumb-2048.jpg" width=450></a>
 </p>
 
 <p align="center">
-<a href="https://www.mapillary.com/map/im/LffInV9C7TocVIfrg0lFpQ" target="_blank"> <img src="https://images.mapillary.com/LffInV9C7TocVIfrg0lFpQ/thumb-2048.jpg" width=175></a>
+<a href="https://www.mapillary.com/map/im/LffInV9C7TocVIfrg0lFpQ" target="_blank"> <img src="https://images.mapillary.com/LffInV9C7TocVIfrg0lFpQ/thumb-2048.jpg" width=450></a>
 </p>
-
-
 
 ###### _Abb.1: Dreiviertelinsel, München, Pressburger-Strasse. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
 ###### _Abb.2: Dreiviertelinsel, Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
