@@ -34,4 +34,4 @@ In der Verkehrsplanung ist meist der motorisierte Verkehr die unerwünschte Verk
 ###### _Abb.1: Dreiviertelinsel, München, Pressburger-Strasse. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
 ###### _Abb.2: Dreiviertelinsel, Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
 ###### _Abb.3: Mittelinsel, München, Birnauer Straße. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
-###### _Abb.4: Mittelinsel, Göttingen, Image Credits: Mapillary. Lizenz: CC0 1.0 Universal_
+###### _Abb.4: Mittelinsel, Göttingen, Image Credits: Mapillary. Lizenz: CC BY-SA 4.0_
