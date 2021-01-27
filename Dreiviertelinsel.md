@@ -1,6 +1,7 @@
 <p align="center">
 <img src="https://www.munichways.com/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="500">
 </p>
+
 ###### _Abb.1: Dreiviertelinsel, München, Pressburger-Strasse. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
 
 Dreiviertelinseln sind ideal für eine effektive Verkehrsberuhigung in schmalen <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradstra%C3%9Fe">  Fahrradstraßen </a> mit erlaubter KFZ-Nutzung. Dabei werden Fahrradstraßen an einzelnen Stellen so verengt, dass Radfahrende immer noch beidseitig fahren können und der KFZ-Verkehr an diesen Stellen einspurig oder kurvig geführt wird. Bei breiteren Straßen können die Inseln auch als Mittelinsel angelegt werden, dabei wird enges überholen durch KFZ-Verkehr unterbunden.
@@ -14,6 +15,7 @@ Wie bei Pollern sollte die Mindestbreite 1,30 Meter betragen, damit Kinderanhän
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/75039974-15866180-54ba-11ea-9826-d3f1c04efd3d.jpg" height="350">
 </p>
+
 ###### _Abb.2: Dreiviertelinsel, Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
 
 <br>
@@ -26,12 +28,14 @@ In der Verkehrsplanung ist meist der motorisierte Verkehr die unerwünschte Verk
 <br>
 </p>
 <p align="center">
-<a href="https://www.mapillary.com/map/im/https://www.mapillary.com/map/im/QaNUzkxAdVHoOkpcQcizvQ" target="_blank"> <img src="https://images.mapillary.com/https://www.mapillary.com/map/im/QaNUzkxAdVHoOkpcQcizvQ/thumb-2048.jpg" width=450></a>
+<a href="https://www.mapillary.com/map/im/QaNUzkxAdVHoOkpcQcizvQ" target="_blank"> <img src="https://images.mapillary.com/QaNUzkxAdVHoOkpcQcizvQ/thumb-2048.jpg" width=450></a>
 </p>
+
 ###### _Abb.3: Mittelinsel, München, Birnauer Straße. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
 
 <p align="center">
 <a href="https://www.mapillary.com/map/im/LffInV9C7TocVIfrg0lFpQ" target="_blank"> <img src="https://images.mapillary.com/LffInV9C7TocVIfrg0lFpQ/thumb-2048.jpg" width=450></a>
 </p>
+
 ###### _Abb.4: Mittelinsel, Göttingen, Image Credits: Mapillary. Lizenz: CC BY-SA 4.0_
 
