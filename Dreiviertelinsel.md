@@ -26,7 +26,7 @@ In der Verkehrsplanung ist meist der motorisierte Verkehr die unerwünschte Verk
 </p>
 
 <p align="center">
-<img src="https://images.mapillary.com/LffInV9C7TocVIfrg0lFpQ/thumb-2048.jpg" height="305">
+<a href="https://www.mapillary.com/map/im/LffInV9C7TocVIfrg0lFpQ" target="_blank"> <img src="https://images.mapillary.com/LffInV9C7TocVIfrg0lFpQ/thumb-2048.jpg" width=175></a>
 </p>
 
 
