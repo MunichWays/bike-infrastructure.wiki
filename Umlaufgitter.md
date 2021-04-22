@@ -6,8 +6,11 @@ _Siehe auch Wikipedia https://de.wikipedia.org/wiki/Umlaufgitter#Mindestbreiten_
 _ADFC_Positionspapier_Umgang_Poller_Umlaufsperren https://www.adfc.de/fileadmin/user_upload/Expertenbereich/Touristik_und_Hotellerie/Positionspapiere/ADFC_Positionspapier_Umgang_Poller_Umlaufsperren.pdf_
 
 <p align="center">
+<img src="https://www.munichways.com/img/infra/Umlaufsperre_Dachauer-_Postillonstr_klein.jpg" height="400">
+</p>
+<p align="center">
 <img src="https://www.munichways.com/img/infra/Poller-Radlfreundlich_20200918_Baesweiler_klein.jpg" height="400">
 </p>
 
-
-###### _Abb.1: Radlfreundliche Umlaufgitter in Baesweiler bei Aachen. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
+###### _Abb.1: Radlfreundliche Umlaufgitter in München, Dachauer Straße BA10 Moosach. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
+###### _Abb.2: Radlfreundliche Umlaufgitter in Baesweiler bei Aachen. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
