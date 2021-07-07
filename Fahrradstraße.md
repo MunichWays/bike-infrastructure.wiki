@@ -12,7 +12,8 @@ Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende 
 </p>
 
 <p>
-Baulich verkehrsberuhigte Fahrradstraßen werden durch modale Filter gestaltet, wie Poller, Blumenkästen oder <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dreiviertelinsel">  Dreiviertelinseln. </a>
+Baulich verkehrsberuhigte Fahrradstraßen werden durch **modale Filter** gestaltet, wie Poller, Blumenkästen oder <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dreiviertelinsel">  Dreiviertelinseln. </a>
+<p> <a href="https://www.mapillary.com/app/?pKey=1684313721778384"> Beispiel verschwenkte Fahrbahnverengung in der Werdenfelsstraße </a> </p>
 
 <a href="https://www.adfc.de/artikel/modale-filter-beruhigen-quartiere-und-schaffen-platz" target="_blank">  ADFC: modale Filter beruhigen Quartiere und schaffen Platz </a>
 
