@@ -10,7 +10,9 @@ Fahrradstraßen sind dem Fahrradverkehr vorbehalten. Mit anderen Fahrzeugen dür
 <p>
 Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende Verkehrsart ist oder dies alsbald zu erwarten ist. Weiterhin können nach den Richtlinien Fahrradstraßen nur dann eingesetzt werden, wenn die Belastung durch den motorisierten Verkehr bei bis zu 400 Kfz/h liegt.
 </p>
+
 **Modale Filter**
+
 <p>
 Baulich verkehrsberuhigte Fahrradstraßen werden durch modale Filter gestaltet, wie Poller, Blumenkästen oder <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dreiviertelinsel">  Dreiviertelinseln. </a>
 <p> <a href="https://www.mapillary.com/app/?pKey=1684313721778384"> Beispiel verschwenkte Fahrbahnverengung in der Werdenfelsstraße </a> </p>
