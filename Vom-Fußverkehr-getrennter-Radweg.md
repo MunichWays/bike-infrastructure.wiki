@@ -10,5 +10,20 @@
 
 <a href="https://www.mapillary.com/map/im/SpXxPDlwq0WHVGn5b2DJQY" target="_blank"> Link zu Mappilary Straßenansichten </a>
 
+Selbsterklärende Wegeführung durch [einheitlich eingefärbte Radwege](https://github.com/MunichWays/bike-infrastructure/wiki/Eingef%C3%A4rbter-Radweg).
+
+Radentscheid München:
+[**Die Farbe der Münchner Fahrradwege**](https://www.radentscheidmuenchen.de/auf-gruenen-bahnen-durch-die-stadt/)
+
+Warum farbige Fahrradwege?
+Farbe macht das Angebot an attraktiven Radwegen für jeden sichtbar und kann zudem über die Farbgebung eine mitreißende, positive Vision der Stadt der Zukunft bei den Menschen verankern.
+
+* Farbe schafft Verkehrsraum für Fahrradfahrende
+* Farbe gibt Orientierung
+* Farbe schützt Fußgänger*innen
+* Farbe kommuniziert
+
+[Download Präsention Radentscheid München](https://www.radentscheidmuenchen.de/downloads/RADENTSCHEID-M%C3%9CNCHEN-Die-Farbe-der-M%C3%BCnchner-Radwege.pdf)
+
 _Abb.1/2: Hildachstraße in München, MunichWays/Mapillary, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
 
