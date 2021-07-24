@@ -2,7 +2,7 @@
 <img src="https://www.radentscheidmuenchen.de/wp-content/uploads/2020/07/Bavariaring-Gr%C3%BCn-1-845x321.jpg" height="400">
 </p>
 
-Selbsterklärende Wegeführung durch einheilich eingefärbte Radwege.
+Selbsterklärende Wegeführung durch einheitlich eingefärbte Radwege.
 Das Radvorrangnetz wird zusätzlich optisch hervorgehoben, wenn es  keine Lücken oder stressige Abschnitte gibt.  Zum Beispiel durch weiß/blaue Punkte oder ein blaues Band.
 
 Radentscheid München:
