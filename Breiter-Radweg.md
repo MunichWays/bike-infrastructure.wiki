@@ -5,6 +5,9 @@ In München, wie in Kopenhagen, mindestens 2,30 Meter an Hauptstraßen.
 
 # 3 Gründe für Radwege in Radentscheid-konformer Breite
 
+<p align="left">
+<img src="https://www.munichways.com/img/infra/Radwegbreite_Lastenrad.jpg" height="200">
+
 ## Sicherheit
 
 Eine Familie kann den Radweg sicher und unter optimaler Aufsicht von minderjährigen Verkehrsteilnehmern nutzen.
