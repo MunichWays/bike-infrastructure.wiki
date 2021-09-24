@@ -5,7 +5,6 @@ In München, wie in Kopenhagen, mindestens 2,30 Meter an Hauptstraßen.
 
 # 4 Gründe für Radwege in Radentscheid-konformer Breite
 
-<p align="left">
 <img src="https://www.munichways.com/img/infra/Radwegbreite_Lastenrad.jpg" height="200">
 
 ## Sicherheit
@@ -15,6 +14,8 @@ Für eine optimale Aufsicht fährt ein Kind idealerweise nicht vor oder hinter d
 Sicht- und Rufkontakt neben dieser.
 Die ERA unterscheidet bei der Festlegung von Verkehrsräumen nicht zwischen Kindern oder Erwachsenen, denn ein
 Kind benötigt durch seine weniger sichere Fahrweise den gleichen Raum wie sicher fahrende erwachsene Personen.
+
+<img src="https://www.munichways.com/img/infra/Kopenhagen-Ampel-1.jpg" height="200">
 
 ## Leistungsfähigkeit
 
@@ -40,7 +41,7 @@ In manchen Nachbarländern werden Radwege, deren Breite ein entspanntes Nebenein
 ## Barrierefreiheit 
 Breite Radwege stellen eine erhebliche Verbesserung für mobilitätseingeschränkte Personen dar und ermöglicht eine Nutzung mit Rollatoren, Rollstühlen und Fahrrädern gleichermaßen. 
 
-<p align="left">
+
 <img src="https://www.munichways.com/img/infra/Rollstuhlfahrer-8-80-Kopenhagen.jpg" height="200">
 
 
