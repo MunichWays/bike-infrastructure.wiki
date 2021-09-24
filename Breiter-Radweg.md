@@ -3,7 +3,7 @@
 </p>
 In München, wie in Kopenhagen, mindestens 2,30 Meter an Hauptstraßen.
 
-# 3 Gründe für Radwege in Radentscheid-konformer Breite
+# 4 Gründe für Radwege in Radentscheid-konformer Breite
 
 <p align="left">
 <img src="https://www.munichways.com/img/infra/Radwegbreite_Lastenrad.jpg" height="200">
@@ -36,6 +36,9 @@ Die Möglichkeit der unterbrechungsfreien Kommunikation zwischen zwei nebeneinan
 an eine moderne Radweginfrastruktur und ist ein wichtiger Schritt in Richtung Gleichstellung zwischen
 Autofahrern und Radfahrenden.
 In manchen Nachbarländern werden Radwege, deren Breite ein entspanntes Nebeneinanderfahren erlauben, auch als „Communication Lanes“ bezeichnet.
+
+## Barrierefreiheit 
+Breite Radwege stellen eine erhebliche Verbesserung für mobilitätseingeschränkte Personen dar und ermöglicht eine Nutzung mit Rollatoren, Rollstühlen und Fahrrädern gleichermaßen. 
 
 
 ###### _Abb.1: Die Lonnekerspoorlaan mit einer breiten Busspur und einem breiten Radweg quert Enschede Roombeek (NL). Original Image Credits: [QIMBY](https://qimby.net/image/488/die-lonnekerspoorlaan-mit-einer-breiten-busspur-und-einem-breiten-radweg-quert-enschede-roombeek-nl) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
