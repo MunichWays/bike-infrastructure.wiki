@@ -40,5 +40,8 @@ In manchen Nachbarländern werden Radwege, deren Breite ein entspanntes Nebenein
 ## Barrierefreiheit 
 Breite Radwege stellen eine erhebliche Verbesserung für mobilitätseingeschränkte Personen dar und ermöglicht eine Nutzung mit Rollatoren, Rollstühlen und Fahrrädern gleichermaßen. 
 
+<p align="left">
+<img src="https://www.munichways.com/img/infra/Rollstuhlfahrer-8-80-Kopenhagen.jpg" height="200">
+
 
 ###### _Abb.1: Die Lonnekerspoorlaan mit einer breiten Busspur und einem breiten Radweg quert Enschede Roombeek (NL). Original Image Credits: [QIMBY](https://qimby.net/image/488/die-lonnekerspoorlaan-mit-einer-breiten-busspur-und-einem-breiten-radweg-quert-enschede-roombeek-nl) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
