@@ -15,7 +15,8 @@ Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende 
 
 <p>
 Baulich verkehrsberuhigte Fahrradstraßen werden durch modale Filter gestaltet, wie Poller, Blumenkästen oder <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dreiviertelinsel">  Dreiviertelinseln. </a>
-<p> <a href="https://www.mapillary.com/app/?pKey=1684313721778384"> Beispiel verschwenkte Fahrbahnverengung in der Werdenfelsstraße </a> </p>
+
+* <p> <a href="https://www.mapillary.com/app/?pKey=1684313721778384"> Beispiel verschwenkte Fahrbahnverengung in der Werdenfelsstraße </a> </p>
 
 * <a href="https://www.adfc.de/artikel/modale-filter-beruhigen-quartiere-und-schaffen-platz" target="_blank">  ADFC: modale Filter beruhigen Quartiere und schaffen Platz </a>
 
@@ -23,14 +24,14 @@ Baulich verkehrsberuhigte Fahrradstraßen werden durch modale Filter gestaltet, 
 <br>
 </p>
 <p align="center">
-<img src="https://www.munichways.com/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="500">
+<img src="https://www.munichways.com/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="400">
 </p>
 
 * Beispiel Abmarkierung Dooring Zone
 
 <p align="center">
 <a href="https://www.mapillary.com/app/?pKey=548532822927104" target="_blank">
-<img src="https://www.munichways.com/img/infra/Dooring-Zone-abmarkiert_Mapillary_Schloßstraße_Friedrichshafen.jpg" height="600"></a>
+<img src="https://www.munichways.com/img/infra/Dooring-Zone-abmarkiert_Mapillary_Schloßstraße_Friedrichshafen.jpg" height="400"></a>
 </p>
 
 **Fahrradzone:**
