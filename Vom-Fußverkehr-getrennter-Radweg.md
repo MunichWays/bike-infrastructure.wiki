@@ -25,7 +25,7 @@ Farbe macht das Angebot an attraktiven Radwegen für jeden sichtbar und kann zud
 
 [Download Präsention Radentscheid München](https://www.radentscheidmuenchen.de/downloads/RADENTSCHEID-M%C3%9CNCHEN-Die-Farbe-der-M%C3%BCnchner-Radwege.pdf)
 
-# Klare Trennung von Fuß- und Radwegen, z.B. an kurzen Engstellen (Lindau vorher/nachher)
+# Klare Trennung von Fuß- und Radwegen (Lindau vorher/nachher)
 
 <a href="https://www.mapillary.com/app/?pKey=234884088654955" target="_blank">
 <img src="https://www.munichways.com/img/infra/vom-Fußverkehr-getrennt_vorher-nachher_Lindau.png" height="600"></a>
