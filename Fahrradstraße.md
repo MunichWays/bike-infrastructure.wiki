@@ -26,9 +26,9 @@ Baulich verkehrsberuhigte Fahrradstraßen werden durch modale Filter gestaltet, 
 <img src="https://www.munichways.com/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="500">
 </p>
 
-<p align="center">
-<img src="Dooring-Zone-abmarkiert_Mapillary_Schloßstraße_Friedrichshafen.jpg" height="300">
-</p>
+<a href="https://www.mapillary.com/app/?pKey=234884088654955" target="_blank">
+<img src="https://www.munichways.com/img/infra/Dooring-Zone-abmarkiert_Mapillary_Schloßstraße_Friedrichshafen.jpg" height="600"></a>
+
 
 **Fahrradzone:**
 
