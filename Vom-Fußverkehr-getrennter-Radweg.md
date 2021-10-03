@@ -25,9 +25,9 @@ Farbe macht das Angebot an attraktiven Radwegen für jeden sichtbar und kann zud
 
 [Download Präsention Radentscheid München](https://www.radentscheidmuenchen.de/downloads/RADENTSCHEID-M%C3%9CNCHEN-Die-Farbe-der-M%C3%BCnchner-Radwege.pdf)
 
-**klare Trennung von Fuß- und Radwegen, z.B. an kurzen Engstellen (Lindau vorher/nachher)
+**klare Trennung von Fuß- und Radwegen, z.B. an kurzen Engstellen (Lindau vorher/nachher)**
 
-<a href="https://www.mapillary.com/map/im/SpXxPDlwq0WHVGn5b2DJQY" target="_blank">
+<a href="https://www.mapillary.com/app/?pKey=234884088654955" target="_blank">
 <img src="https://www.munichways.com/img/infra/vom-Fußverkehr-getrennt_vorher-nachher_Lindau.png" height="400"></a>
 
 _Abb.1/2: Hildachstraße in München, MunichWays/Mapillary, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
