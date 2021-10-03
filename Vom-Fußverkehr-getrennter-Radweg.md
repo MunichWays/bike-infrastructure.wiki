@@ -28,7 +28,7 @@ Farbe macht das Angebot an attraktiven Radwegen für jeden sichtbar und kann zud
 # Klare Trennung von Fuß- und Radwegen, z.B. an kurzen Engstellen (Lindau vorher/nachher)
 
 <a href="https://www.mapillary.com/app/?pKey=234884088654955" target="_blank">
-<img src="https://www.munichways.com/img/infra/vom-Fußverkehr-getrennt_vorher-nachher_Lindau.png" height="400"></a>
+<img src="https://www.munichways.com/img/infra/vom-Fußverkehr-getrennt_vorher-nachher_Lindau.png" height="600"></a>
 
 _Abb.1/2: Hildachstraße in München, MunichWays/Mapillary, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
 
