@@ -3,7 +3,7 @@
 Befinden sich Parkstreifen neben der Fahrbahn, soll ein Sicherheitstrennstreifen mit mindestens 50 cm, besser jedoch mit 75 cm, Abstand angelegt
 werden. Dieser schützt Radfahrende vor sich öffnenden Autotüren.
 
-**Orientierung und Sicherheit durch Markierungen **
+**Orientierung und Sicherheit durch Markierungen**
 - Dooring Zonen abmarkieren gibt Orientierung und Sicherheit
 - [Trennung Fuß-Radverkehr](https://github.com/MunichWays/bike-infrastructure/wiki/Vom-Fu%C3%9Fverkehr-getrennter-Radweg) gibt Orientierung und schafft Entspannung
 - Rad Symbole und Pfeile an Abzweigungen geben Orientierung und hebt das Radnetz hervor
