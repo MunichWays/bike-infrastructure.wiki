@@ -39,4 +39,4 @@
 * [Fahrradstraße](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradstra%C3%9Fe)
 * [Öffnung einer Einbahnstraße für Fahrräder](https://github.com/MunichWays/bike-infrastructure/wiki/%C3%96ffnung-einer-Einbahnstra%C3%9Fe-f%C3%BCr-Fahrradfahrer)
 * [Umlaufgitter](https://github.com/MunichWays/bike-infrastructure/wiki/Umlaufgitter)
-* [Gemeinsame Nutzung, auch Shared Space genannt](https://github.com/MunichWays/bike-infrastructure/wiki/Begegnungszone)
+* [Begegnungszone (Shared Space)](https://github.com/MunichWays/bike-infrastructure/wiki/Begegnungszone)
