@@ -18,4 +18,4 @@ Positive Beispiele aus anderen Ländern sind ein rückläufiger Sekundenzähler 
 </p>
 
 
-###### _Abb.1: Ampel gruen. Image Credits: [QIMBY](https://qimby.net/image/512/ampel-gruen) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
+###### _Abb.1/2: Ampel gruen. Image Credits: [QIMBY](https://qimby.net/image/512/ampel-gruen) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
