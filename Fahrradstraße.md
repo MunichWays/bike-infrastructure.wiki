@@ -27,6 +27,11 @@ Baulich verkehrsberuhigte Fahrradstraßen werden durch modale Filter gestaltet, 
 <img src="https://www.munichways.com/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="400">
 </p>
 
+**Orientierung und Sicherheit durch Markierungen**
+- [Dooring Zonen](https://github.com/MunichWays/bike-infrastructure/wiki/Dooring-Schutzstreifen) abmarkieren gibt Orientierung und Sicherheit
+- [Trennung Fuß-Radverkehr](https://github.com/MunichWays/bike-infrastructure/wiki/Vom-Fu%C3%9Fverkehr-getrennter-Radweg) gibt Orientierung und schafft Entspannung
+- [Rad Symbole und Pfeile an Abzweigungen](https://www.munichways.com/img/infra/Vom-Fußverkehr-getrennter-Radweg_Lindau_2021.jpg)  geben Orientierung und heben das Radnetz hervor
+
 * Beispiel Abmarkierung Dooring Zone
 
 <p align="center">
