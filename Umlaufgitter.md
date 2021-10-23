@@ -8,13 +8,15 @@ _[ADFC_Positionspapier_Umgang_Poller_Umlaufsperren](https://www.adfc.de/fileadmi
 
 <p align="center">
 <img src="https://www.munichways.com/img/infra/Umlaufsperre_Dachauer-_Postillonstr_klein.jpg" height="400">
-München Dachauer Straße Ecke Postillonstraße: Optisch gut integriert in grau/weiß. Ohne Überlappung mit ausreichendem Abstand von der schlecht einsehbaren Seitenstraße wegführend
+München, Dachauer Straße Ecke Postillonstraße: Optisch gut integriert in grau/weiß. Ohne Überlappung mit ausreichendem Abstand. Wichtiges Detail: von der schlecht einsehbaren Seitenstraße wegführend.
 </p>
 <p align="center">
 <img src="https://www.munichways.com/img/infra/Umlaufgitter-Planegg-Bruggergangerl-2021_klein.jpg" height="400">
+Planegg, Bruggergangerl: Ohne Überlappung mit ausreichendem Abstand in einem schmalen Weg. Wichtiges Detail: weit genug innen vor der Ausfahrt auf die Straße positioniert. 
 </p>
 <p align="center">
 <img src="https://www.munichways.com/img/infra/Poller-Radlfreundlich_20200918_Baesweiler_klein.jpg" height="400">
+Baesweiler bei Aachen: Ohne Überlappung mit ausreichendem Abstand  in einem schmalen Weg. Wichtiges Detail: schräg ausgerichtet für eine komfortable Durchfahrt mit Kindernhänger. 
 </p>
 
 ###### _Abb.1: Radlfreundliche Umlaufgitter in München, Dachauer Straße BA10 Moosach. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
