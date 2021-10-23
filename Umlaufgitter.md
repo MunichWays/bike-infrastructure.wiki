@@ -14,17 +14,20 @@ _München, Dachauer Straße Ecke Postillonstraße:_
 * Wichtiges Detail: von der schlecht einsehbaren Seitenstraße wegführend.
 
 <img src="https://www.munichways.com/img/infra/Umlaufgitter-Planegg-Bruggergangerl-2021_klein.jpg" height="400">
-Planegg, Bruggergangerl
 
-Ohne Überlappung mit ausreichendem Abstand in einem schmalen Weg. 
+_Planegg, Bruggergangerl_
 
-Wichtiges Detail: weit genug innen vor der Ausfahrt auf die Straße positioniert. 
+* Ohne Überlappung mit ausreichendem Abstand in einem schmalen Weg. 
+* Wichtiges Detail: weit genug innen vor der Ausfahrt auf die Straße positioniert. 
 
-</p>
-<p align="center">
 <img src="https://www.munichways.com/img/infra/Poller-Radlfreundlich_20200918_Baesweiler_klein.jpg" height="400">
-Baesweiler bei Aachen: Ohne Überlappung mit ausreichendem Abstand  in einem schmalen Weg. Wichtiges Detail: schräg ausgerichtet für eine komfortable Durchfahrt mit Kindernhänger. 
+
+_Baesweiler bei Aachen:_ 
+
+* Ohne Überlappung mit ausreichendem Abstand in einem schmalen Weg. 
+* Wichtiges Detail: schräg ausgerichtet für eine komfortable Durchfahrt mit Kinderanhänger. 
 </p>
 
 ###### _Abb.1: Radlfreundliche Umlaufgitter in München, Dachauer Straße BA10 Moosach. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
-###### _Abb.2: Radlfreundliche Umlaufgitter in Baesweiler bei Aachen. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
+###### _Abb.2: Radlfreundliche Umlaufgitter in Planegg, Bruggergangerl. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
+###### _Abb.3: Radlfreundliche Umlaufgitter in Baesweiler bei Aachen. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
