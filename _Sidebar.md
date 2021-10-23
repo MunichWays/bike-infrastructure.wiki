@@ -22,6 +22,7 @@
 * [Vorfahrt](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Vorfahrt)
 * [Schranke](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Schranke)
 * [Dreiviertelinsel](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Dreiviertelinsel)
+* [Fahrrad-Symbole und Richungspfeile](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrrad-Symbole)
 
 **3. Sichere, komfortable und stressfreie Kreuzungen und Einmündungen**
 * [Einmündungen mit freier Sicht](https://github.com/MunichWays/bike-infrastructure/wiki/Einm%C3%BCndungen-mit-freier-Sicht)
