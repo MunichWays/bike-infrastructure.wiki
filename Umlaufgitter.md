@@ -2,10 +2,7 @@
 
 Der Mindestabstand der Umlaufgitter voneinander muss mindestens **1,50 Meter** betragen, Überlappungen der Gitter dürfen nicht auftreten. Insbesondere soll ein „bequemes und sicheres Durchfahren mit Rollstühlen […] oder einem Fahrradanhänger ohne Rangieren möglich sein“. 
 
-_[Wikipedia Umlaufgitter#Mindestbreiten](https://de.wikipedia.org/wiki/Umlaufgitter#Mindestbreiten)_
- 
-_[ADFC_Positionspapier_Umgang_Poller_Umlaufsperren](https://www.adfc.de/fileadmin/user_upload/Expertenbereich/Touristik_und_Hotellerie/Positionspapiere/ADFC_Positionspapier_Umgang_Poller_Umlaufsperren.pdf)_
-
+## Beispiel 1
 <img src="https://www.munichways.com/img/infra/Umlaufsperre_Dachauer-_Postillonstr_klein.jpg" height="400">
 
 _München, Dachauer Straße Ecke Postillonstraße:_
@@ -27,6 +24,14 @@ _Baesweiler bei Aachen:_
 * Ohne Überlappung mit ausreichendem Abstand in einem schmalen Weg. 
 * Wichtiges Detail: schräg ausgerichtet für eine komfortable Durchfahrt mit Kinderanhänger. 
 </p>
+
+## Weblinks
+
+_[Wikipedia Umlaufgitter#Mindestbreiten](https://de.wikipedia.org/wiki/Umlaufgitter#Mindestbreiten)_
+ 
+_[ADFC_Positionspapier_Umgang_Poller_Umlaufsperren](https://www.adfc.de/fileadmin/user_upload/Expertenbereich/Touristik_und_Hotellerie/Positionspapiere/ADFC_Positionspapier_Umgang_Poller_Umlaufsperren.pdf)_
+
+## Einzelnachweise
 
 ###### _Abb.1: Radlfreundliche Umlaufgitter in München, Dachauer Straße BA10 Moosach. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
 ###### _Abb.2: Radlfreundliche Umlaufgitter in Planegg, Bruggergangerl. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
