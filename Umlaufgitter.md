@@ -6,10 +6,11 @@ _[Wikipedia Umlaufgitter#Mindestbreiten](https://de.wikipedia.org/wiki/Umlaufgit
  
 _[ADFC_Positionspapier_Umgang_Poller_Umlaufsperren](https://www.adfc.de/fileadmin/user_upload/Expertenbereich/Touristik_und_Hotellerie/Positionspapiere/ADFC_Positionspapier_Umgang_Poller_Umlaufsperren.pdf)_
 
-<p align="center">
 <img src="https://www.munichways.com/img/infra/Umlaufsperre_Dachauer-_Postillonstr_klein.jpg" height="400">
-München, Dachauer Straße Ecke Postillonstraße: Optisch gut integriert in grau/weiß. Ohne Überlappung mit ausreichendem Abstand. Wichtiges Detail: von der schlecht einsehbaren Seitenstraße wegführend.
-</p>
+München, Dachauer Straße Ecke Postillonstraße: Optisch gut integriert in grau/weiß. Ohne Überlappung mit ausreichendem Abstand. 
+
+Wichtiges Detail: von der schlecht einsehbaren Seitenstraße wegführend.
+
 <p align="center">
 <img src="https://www.munichways.com/img/infra/Umlaufgitter-Planegg-Bruggergangerl-2021_klein.jpg" height="400">
 Planegg, Bruggergangerl: Ohne Überlappung mit ausreichendem Abstand in einem schmalen Weg. Wichtiges Detail: weit genug innen vor der Ausfahrt auf die Straße positioniert. 
