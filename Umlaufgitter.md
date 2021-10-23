@@ -2,7 +2,7 @@
 
 Der Mindestabstand der Umlaufgitter voneinander muss mindestens **1,50 Meter** betragen, Überlappungen der Gitter dürfen nicht auftreten. Insbesondere soll ein „bequemes und sicheres Durchfahren mit Rollstühlen […] oder einem Fahrradanhänger ohne Rangieren möglich sein“. 
 
-_Siehe auch Wikipedia https://de.wikipedia.org/wiki/Umlaufgitter#Mindestbreiten_ 
+_Siehe auch [Wikipedia Umlaufgitter#Mindestbreiten](https://de.wikipedia.org/wiki/Umlaufgitter#Mindestbreiten)_ 
 _ADFC_Positionspapier_Umgang_Poller_Umlaufsperren https://www.adfc.de/fileadmin/user_upload/Expertenbereich/Touristik_und_Hotellerie/Positionspapiere/ADFC_Positionspapier_Umgang_Poller_Umlaufsperren.pdf_
 
 <p align="center">
