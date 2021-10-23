@@ -9,8 +9,8 @@ _[ADFC_Positionspapier_Umgang_Poller_Umlaufsperren](https://www.adfc.de/fileadmi
 <img src="https://www.munichways.com/img/infra/Umlaufsperre_Dachauer-_Postillonstr_klein.jpg" height="400">
 _München, Dachauer Straße Ecke Postillonstraße:_
 
-*Optisch gut integriert in grau/weiß. Ohne Überlappung mit ausreichendem Abstand. 
-*Wichtiges Detail: von der schlecht einsehbaren Seitenstraße wegführend.
+* Optisch gut integriert in grau/weiß. Ohne Überlappung mit ausreichendem Abstand. 
+* Wichtiges Detail: von der schlecht einsehbaren Seitenstraße wegführend.
 
 <img src="https://www.munichways.com/img/infra/Umlaufgitter-Planegg-Bruggergangerl-2021_klein.jpg" height="400">
 Planegg, Bruggergangerl
