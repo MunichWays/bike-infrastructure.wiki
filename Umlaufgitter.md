@@ -7,6 +7,7 @@ _[Wikipedia Umlaufgitter#Mindestbreiten](https://de.wikipedia.org/wiki/Umlaufgit
 _[ADFC_Positionspapier_Umgang_Poller_Umlaufsperren](https://www.adfc.de/fileadmin/user_upload/Expertenbereich/Touristik_und_Hotellerie/Positionspapiere/ADFC_Positionspapier_Umgang_Poller_Umlaufsperren.pdf)_
 
 <img src="https://www.munichways.com/img/infra/Umlaufsperre_Dachauer-_Postillonstr_klein.jpg" height="400">
+
 _München, Dachauer Straße Ecke Postillonstraße:_
 
 * Optisch gut integriert in grau/weiß. Ohne Überlappung mit ausreichendem Abstand. 
