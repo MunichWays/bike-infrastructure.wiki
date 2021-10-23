@@ -2,26 +2,28 @@
 
 Der Mindestabstand der Umlaufgitter voneinander muss mindestens **1,50 Meter** betragen, Überlappungen der Gitter dürfen nicht auftreten. Insbesondere soll ein „bequemes und sicheres Durchfahren mit Rollstühlen […] oder einem Fahrradanhänger ohne Rangieren möglich sein“. 
 
-## Beispiel 1
+## Beispiel 1 - optisch gut integriert
 <img src="https://www.munichways.com/img/infra/Umlaufsperre_Dachauer-_Postillonstr_klein.jpg" height="400">
 
 _München, Dachauer Straße Ecke Postillonstraße:_
 
-* Optisch gut integriert in grau/weiß. Ohne Überlappung mit ausreichendem Abstand. 
+* Optisch gut integriert in grau/weiß. **Ohne Überlappung mit ausreichendem Abstand**. 
 * Wichtiges Detail: von der schlecht einsehbaren Seitenstraße wegführend.
 
+## Beispiel 2 - nach innen positioniert
 <img src="https://www.munichways.com/img/infra/Umlaufgitter-Planegg-Bruggergangerl-2021_klein.jpg" height="400">
 
 _Planegg, Bruggergangerl_
 
-* Ohne Überlappung mit ausreichendem Abstand in einem schmalen Weg. 
+* **Ohne Überlappung mit ausreichendem Abstand** in einem schmalen Weg. 
 * Wichtiges Detail: weit genug innen vor der Ausfahrt auf die Straße positioniert. 
 
+## Beispiel 3 - schräg ausgerichtet
 <img src="https://www.munichways.com/img/infra/Poller-Radlfreundlich_20200918_Baesweiler_klein.jpg" height="400">
 
 _Baesweiler bei Aachen:_ 
 
-* Ohne Überlappung mit ausreichendem Abstand in einem schmalen Weg. 
+* **Ohne Überlappung mit ausreichendem Abstand** in einem schmalen Weg. 
 * Wichtiges Detail: schräg ausgerichtet für eine komfortable Durchfahrt mit Kinderanhänger. 
 </p>
 
