@@ -9,6 +9,9 @@ _ADFC_Positionspapier_Umgang_Poller_Umlaufsperren https://www.adfc.de/fileadmin/
 <img src="https://www.munichways.com/img/infra/Umlaufsperre_Dachauer-_Postillonstr_klein.jpg" height="400">
 </p>
 <p align="center">
+<img src="https://www.munichways.com/img/infra/Umlaufgitter-Planegg-Bruggergangerl-2021_klein.jpg" height="400">
+</p>
+<p align="center">
 <img src="https://www.munichways.com/img/infra/Poller-Radlfreundlich_20200918_Baesweiler_klein.jpg" height="400">
 </p>
 
