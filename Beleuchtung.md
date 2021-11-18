@@ -1,5 +1,24 @@
 # Beleuchtung aller Radwege im RadlVorrang-Netz
 
+## Ziel/Forderung 
+* alle RadlVorrang-Strecken sind beleuchtet, damit mehr Menschen dort das ganze Jahr gerne fahren
+
+## Vorteile
+* gefühlte Sicherheit im dunklen allgemein
+* Hindernisse erkennen
+* Wegeführung erkennen
+* Qualitätsmerkmal (mehr Menschen fahren gerne mit dem Rad, wenn die Wege beleuchtet sind)
+
+## Umsetzungsmöglichkeiten
+* Insektenfreundliche LEDs
+* niedrige Leuchten
+* Bodenelemente
+* Zeitgesteuert, z.B. nur zu den Hauptverkehrszeiten oder mit Bewegungssensoren
+
+# Lnks
+https://www.runtervomgas.de/menschen-und-geschichten/artikeluebersicht/sicher-durch-die-nacht/
+
+
 
 
 
