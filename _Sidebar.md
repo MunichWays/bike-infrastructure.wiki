@@ -12,7 +12,7 @@
 * [Vom-Fußverkehr-getrennter-Radweg](https://github.com/MunichWays/bike-infrastructure/wiki/Vom-Fu%C3%9Fverkehr-getrennter-Radweg)
 * [Geschwindgkeitsreduzierung Tempo 30](https://github.com/MunichWays/bike-infrastructure/wiki/Geschwindgkeitsreduzierung-Tempo-30)
 * [Abstützhilfen](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Abst%C3%BCtzhilfen) 
-* [Berleuchtung](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Berleuchtung)
+* [Beleuchtung](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Beleuchtung)
 
 **2. Durchgängiges und leistungsfähiges Rad-Vorrangnetz**
 * [ebener Radweg (wurzelfrei und ohne Bordsteinkanten)](https://github.com/MunichWays/bike-infrastructure/wiki/ebener-Radweg)
