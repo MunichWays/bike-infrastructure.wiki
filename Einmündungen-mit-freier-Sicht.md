@@ -6,7 +6,7 @@ vor allen Einmündungen müssen Parkplätze entfallen und baulich gesicherte Fl�
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/75044644-49658500-54c2-11ea-9641-52454eccbaf9.jpg" height="305">
 </p>
-Im Bild oben ist hinter den Radabstellplätzen eine Einfahrt. Dieser Radweg in der nähe von Amsterdam wird eben und einheitlich eingefärbt forteführt. Die Sichtbeziehung kann nicht zugeparkt werden.  
+Im Bild oben ist hinter den Radabstellplätzen eine Einfahrt. Dieser Radweg in der nähe von Amsterdam wird eben und einheitlich eingefärbt fortgeführt. Die Sichtbeziehung kann nicht zugeparkt werden.  
 Im Bild unten (Riesenfeldstraße, München) wurden ehemalige Parkplätze durch Poller gesichert. Diese Flächen könnten auch durch Stadtgrün oder Fahrradabstellplätze aufgewertet werden.  
 <br><br>
 <p align="center">
