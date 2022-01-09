@@ -26,16 +26,10 @@ In der Verkehrsplanung ist meist der motorisierte Verkehr die unerwünschte Verk
 <p>
 <a href="https://www.adfc.de/artikel/modale-filter-beruhigen-quartiere-und-schaffen-platz" target="_blank">  ADFC: modale Filter beruhigen Quartiere und schaffen Platz </a>
 <br>
-</p>
-<p align="center">
-<a href="https://www.mapillary.com/map/im/QaNUzkxAdVHoOkpcQcizvQ" target="_blank"> Mapillary </a>
-</p>
 
-###### _Abb.3: Mittelinsel, München, Birnauer Straße. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
+* Beispiel Mittelinsel, München, Birnauer Straße. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal
+<a href="https://www.mapillary.com/map/im/QaNUzkxAdVHoOkpcQcizvQ" target="_blank"> Link zu Mapillary</a>
 
-<p align="center">
-<a href="https://www.mapillary.com/map/im/LffInV9C7TocVIfrg0lFpQ" target="_blank"> Mapillary </a>
-</p>
+* Beispiel Dreiviertelinsel, Göttingen, Image Credits: Mapillary. Lizenz: CC BY-SA 4.0, <a href="https://www.mapillary.com/map/im/LffInV9C7TocVIfrg0lFpQ" target="_blank"> Link zu Mapillary </a>
 
-###### _Abb.4: Dreiviertelinsel, Göttingen, Image Credits: Mapillary. Lizenz: CC BY-SA 4.0_
 
