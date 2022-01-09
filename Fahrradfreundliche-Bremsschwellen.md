@@ -11,9 +11,9 @@ Die Ausgestaltung soll so erfolgen, dass auch Lastenräder oder Einsatzfahrzeuge
 </a></p>
 
 <p align="center">
-<img src="https://www.munichways.com/img/infra/Fahrradfreundliche-Bremsschwellen-Blutenburgstr.jpg" height="400">
+<a href="https://www.mapillary.com/app/?pKey=491843585496287" target="_blank"><img src="https://www.munichways.com/img/infra/Fahrradfreundliche-Bremsschwellen-Blutenburgstr.jpg" height="400"></a>
 <br>
-Fahrradfreundliche niedrige Bremsschwelle mit weichen Übergängen und Fahrbahnverengung durch Bäume in der Blutenburgstraße in München.
+Fahrradfreundliche niedrige Bremsschwelle mit weichen Übergängen und Fahrbahnverengung durch Bäume in der <a href="https://www.mapillary.com/app/?pKey=491843585496287" target="_blank">Blutenburgstraße </a> in München.
 </p>
 
 Literaturempfehlungen:
