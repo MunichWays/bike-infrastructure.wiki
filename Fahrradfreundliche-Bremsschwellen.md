@@ -5,7 +5,8 @@ Die Ausgestaltung soll so erfolgen, dass auch Lastenräder oder Einsatzfahrzeuge
 "Die seinerzeit in Berlin erprobten Berliner Kissen („Coussins berlinois“) sind insbesondere in Frankreich beliebt. Damit werden kleinere Bremsschwellen bezeichnet, die von LKW und Radfahrern über- bzw. umfahren werden können."
 
 <p align="center">
-<img src="https://www.stadtentwicklung.berlin.de/staedtebau/foerderprogramme/stadtumbau/fileadmin/_processed_/2/0/csm_1508kissen_buegel_ba_140ff0fb50.jpg" height="400">
+<img src="https://www.munichways.com/img/infra/Fahrradfreundliche-Bremsschwellen-Berliner-Kissen.jpg" height="400">
+<img src="https://www.munichways.com/img/infra/Fahrradfreundliche-Bremsschwellen-Blutenburgstr.jpg" height="400">
 </p>
 <p  align="center"> <a href="https://www.stadtentwicklung.berlin.de/staedtebau/foerderprogramme/stadtumbau/Lehrter-Strasse-Verkehrsberuhigung.7386.0.html" target="_blank"> Die verkehrsberuhigte Lehrter Straße © Bezirksamt Mitte von Berlin
 </a></p>
