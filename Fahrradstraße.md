@@ -13,18 +13,22 @@ Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende 
 
 **Modale Filter**
 
-<p>
-Baulich verkehrsberuhigte Fahrradstraßen werden durch modale Filter gestaltet, wie <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dooring-Schutzstreifen">  Dooring-Schutzstreifen,</a>, <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Einm%C3%BCndungen-mit-freier-Sicht">  Einmündungen mit freier Sicht sowie durch Fahrbahnverengungen mit Blumenkästen oder <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dreiviertelinsel">  Dreiviertelinseln. </a>
+<p> Baulich verkehrsberuhigte Fahrradstraßen werden durch modale Filter gestaltet. </p>
 
-* <p> <a href="https://www.mapillary.com/app/?pKey=1684313721778384"> Beispiel verschwenkte Fahrbahnverengung in der Werdenfelsstraße </a> </p>
+* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dooring-Schutzstreifen">  Dooring-Schutzstreifen,</a>
 
-* <a href="https://www.adfc.de/artikel/modale-filter-beruhigen-quartiere-und-schaffen-platz" target="_blank">  ADFC: modale Filter beruhigen Quartiere und schaffen Platz </a>
+* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Einm%C3%BCndungen-mit-freier-Sicht">  Einmündungen mit freier Sicht
 
-* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dreiviertelinsel" target="_blank">  MunichWays: Beispiele Dreiviertelinsel </a>
+* Fahrbahnverengungen mit Blumenkästen oder <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dreiviertelinsel">  Dreiviertelinseln. </a>
+
 <br>
-</p>
 <p align="center">
 <img src="https://www.munichways.com/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="400">
+<p>
+ 
+* <a href="https://www.mapillary.com/app/?pKey=1684313721778384"> Beispiel verschwenkte Fahrbahnverengung in der Werdenfelsstraße </a> </p>
+
+* <a href="https://www.adfc.de/artikel/modale-filter-beruhigen-quartiere-und-schaffen-platz" target="_blank">  ADFC: modale Filter beruhigen Quartiere und schaffen Platz </a>
 </p>
 
 **Orientierung und Sicherheit durch Markierungen**
