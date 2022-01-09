@@ -6,12 +6,14 @@ Die Ausgestaltung soll so erfolgen, dass auch Lastenräder oder Einsatzfahrzeuge
 
 <p  align="center"> 
 <img src="https://www.munichways.com/img/infra/Fahrradfreundliche-Bremsschwellen-Berliner-Kissen.jpg" height="400">
-<a href="https://www.stadtentwicklung.berlin.de/staedtebau/foerderprogramme/stadtumbau/Lehrter-Strasse-Verkehrsberuhigung.7386.0.html" target="_blank"> Die verkehrsberuhigte Lehrter Straße © Bezirksamt Mitte von Berlin
+<br>
+<a href="https://www.stadtentwicklung.berlin.de/staedtebau/foerderprogramme/stadtumbau/Lehrter-Strasse-Verkehrsberuhigung.7386.0.html" target="_blank"> Die verkehrsberuhigte Lehrter Straße © Bezirksamt Mitte von Berlin mit Fahrrad-Abstellplätzen
 </a></p>
 
 <p align="center">
 <img src="https://www.munichways.com/img/infra/Fahrradfreundliche-Bremsschwellen-Blutenburgstr.jpg" height="400">
-Fahrradfreundliche niedrige Bremsschwelle mit weichen Übergängen in der Blutenburgstraße in München.
+<br>
+Fahrradfreundliche niedrige Bremsschwelle mit weichen Übergängen und Fahrbahnverengung durch Bäume in der Blutenburgstraße in München.
 </p>
 
 Literaturempfehlungen:
