@@ -21,6 +21,12 @@ Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende 
 
 * <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dreiviertelinsel"> **Fahrbahnverengungen** </a> mit Blumenkästen oder Dreiviertelinseln.
 
+* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradfreundliche-Bremsschwellen"> **Fahrradfreundliche-Bremsschwellen** </a>
+
+<p align="center">
+<a href="https://www.mapillary.com/app/?pKey=491843585496287" target="_blank"><img src="https://www.munichways.com/img/infra/Fahrradfreundliche-Bremsschwellen-Blutenburgstr.jpg" height="400"></a>
+<br>
+
 <br>
 <p align="center">
 <img src="https://www.munichways.com/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="400">
