@@ -26,10 +26,14 @@ Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende 
 <p align="center">
 <a href="https://www.mapillary.com/app/?pKey=491843585496287" target="_blank"><img src="https://www.munichways.com/img/infra/Fahrradfreundliche-Bremsschwellen-Blutenburgstr.jpg" height="400"></a>
 <br>
+Fahrradfreundliche niedrige Bremsschwelle mit weichen Übergängen und Fahrbahnverengung durch Bäume in der <a href="https://www.mapillary.com/app/?pKey=491843585496287" target="_blank">Blutenburgstraße </a> in München.
+</p>
 
 <br>
 <p align="center">
 <img src="https://www.munichways.com/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="400">
+<br>
+Dreiviertelinsel in der Pressburger-Straße in München. 
 <p>
  
 * <a href="https://www.mapillary.com/app/?pKey=1684313721778384"> Beispiel verschwenkte Fahrbahnverengung in der Werdenfelsstraße </a> </p>
