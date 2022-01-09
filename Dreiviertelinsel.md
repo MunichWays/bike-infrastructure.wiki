@@ -28,13 +28,13 @@ In der Verkehrsplanung ist meist der motorisierte Verkehr die unerwünschte Verk
 <br>
 </p>
 <p align="center">
-<a href="https://www.mapillary.com/map/im/QaNUzkxAdVHoOkpcQcizvQ" target="_blank"> <img src="https://images.mapillary.com/QaNUzkxAdVHoOkpcQcizvQ/thumb-2048.jpg" width=450></a>
+<a href="https://www.mapillary.com/map/im/QaNUzkxAdVHoOkpcQcizvQ" target="_blank"> Mapillary </a>
 </p>
 
 ###### _Abb.3: Mittelinsel, München, Birnauer Straße. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
 
 <p align="center">
-<a href="https://www.mapillary.com/map/im/LffInV9C7TocVIfrg0lFpQ" target="_blank"> <img src="https://images.mapillary.com/LffInV9C7TocVIfrg0lFpQ/thumb-2048.jpg" width=450></a>
+<a href="https://www.mapillary.com/map/im/LffInV9C7TocVIfrg0lFpQ" target="_blank"> Mapillary </a>
 </p>
 
 ###### _Abb.4: Dreiviertelinsel, Göttingen, Image Credits: Mapillary. Lizenz: CC BY-SA 4.0_
