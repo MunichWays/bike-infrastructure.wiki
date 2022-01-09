@@ -57,7 +57,7 @@ Dreiviertelinsel in der Pressburger-Straße in München.
 
 
 <p align="center">
-<img src="https://www.bmvi.de/SharedDocs/DE/Bilder/StV/stvo-novelle-5-fahrradzone.jpg?__blob=normal" height="200">
+<img src="https://www.munichways.com/img/infra/FahrradZone-Schild.jpg">
 </p>
 
 Analog zu Tempo-30-Zonen können die Kommunen künftig Fahrradzonen einrichten. Hier sind nur Radfahrer erlaubt, außer ein Zusatzschild gibt die Zone auch für andere Verkehrsteilnehmer frei. Die Höchstgeschwindigkeit beträgt 30 km/h. Der Radverkehr darf weder gefährdet noch behindert werden.
