@@ -15,7 +15,7 @@ Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende 
 
 <p> Baulich verkehrsberuhigte Fahrradstraßen werden durch modale Filter gestaltet. </p>
 
-* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dooring-Schutzstreifen">  Dooring-Schutzstreifen,</a>
+* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dooring-Schutzstreifen">  **Dooring-Schutzstreifen**,</a>
 
 * <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Einm%C3%BCndungen-mit-freier-Sicht">  Einmündungen mit freier Sicht
 
