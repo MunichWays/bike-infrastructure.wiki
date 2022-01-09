@@ -17,9 +17,9 @@ Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende 
 
 * <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dooring-Schutzstreifen">  **Dooring-Schutzstreifen**,</a>
 
-* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Einm%C3%BCndungen-mit-freier-Sicht">  Einmündungen mit freier Sicht
+* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Einm%C3%BCndungen-mit-freier-Sicht">  **Einmündungen mit freier Sicht**
 
-* Fahrbahnverengungen mit Blumenkästen oder <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dreiviertelinsel">  Dreiviertelinseln. </a>
+* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dreiviertelinsel"> **Fahrbahnverengungen **</a> mit Blumenkästen oder Dreiviertelinseln.
 
 <br>
 <p align="center">
