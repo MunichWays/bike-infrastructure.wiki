@@ -10,7 +10,7 @@ werden. Dieser schützt Radfahrende vor sich öffnenden Autotüren.
 
 <p align="center">
 <a href="https://www.mapillary.com/app/?pKey=548532822927104" target="_blank">
-<img src="https://www.munichways.com/img/infra/Dooring-Zone-abmarkiert_Mapillary_Schloßstraße_Friedrichshafen.jpg" height="300">
+<img src="https://www.munichways.com/img/infra/Dooring-Zone-abmarkiert_Mapillary_Schloßstraße_Friedrichshafen.jpg" height="300"></a>
 
 <a href="https://www.mapillary.com/app/?pKey=1240651663021402" target="_blank">
 <img src="https://www.munichways.com/img/infra/Dooring-Zone-abmarkiert_Mapillary_Clemensstrasse.jpg" height="300"></a>
