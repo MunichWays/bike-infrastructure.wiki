@@ -29,8 +29,8 @@
 * [Einmündungen mit freier Sicht](https://github.com/MunichWays/bike-infrastructure/wiki/Einm%C3%BCndungen-mit-freier-Sicht)
 * [Ampel für Radfahrende](https://github.com/MunichWays/bike-infrastructure/wiki/Ampel-f%C3%BCr-Radfahrende)
 * [Radverkehrsführung im Kreisverkehr](https://github.com/MunichWays/bike-infrastructure/wiki/Radverkehrsf%C3%BChrung-im-Kreisverkehr)
-* [vorgezogene Aufstellfläche](https://github.com/MunichWays/bike-infrastructure/wiki/vorgezogene-Aufstellfl%C3%A4che)
 * [Fahrradfreundliche Bremsschwellen](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradfreundliche-Bremsschwellen)
+* [vorgezogene Aufstellfläche](https://github.com/MunichWays/bike-infrastructure/wiki/vorgezogene-Aufstellfl%C3%A4che)
 * [Aufstellfläche zum Linksabbiegen](https://github.com/MunichWays/bike-infrastructure/wiki/Aufstellfl%C3%A4che-zum-Linksabbiegen)
 * [Fahrradfreundliche Umlaufgitter](https://github.com/MunichWays/bike-infrastructure/wiki/Umlaufgitter)
 
