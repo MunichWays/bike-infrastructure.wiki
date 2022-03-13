@@ -31,7 +31,7 @@ Lass Dich inspirieren von unseren Beispielen.
 * [Brücke für Fuß- und Fahrradverkehr](https://github.com/MunichWays/bike-infrastructure/wiki/Bruecke)
 ## Attraktivität und Sicherheit
 * [Dooring-Schutzstreifen](https://github.com/MunichWays/bike-infrastructure/wiki/Dooring-Schutzstreifen)
-* [Fahrradfreundliche Bremsschwellen](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradfreundliche-Bremsschwellen)
+* [Höhengleiche-Querungen mit Fahrbahnverengung](https://github.com/MunichWays/bike-infrastructure/wiki/Hoehengleiche-Querungen)
 * [ebener Radweg (wurzelfrei und ohne Bordsteinkanten)](https://github.com/MunichWays/bike-infrastructure/wiki/ebener-Radweg)
 * [Dreiviertelinsel](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Dreiviertelinsel)
 * [Schranke](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Schranke)
