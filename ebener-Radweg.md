@@ -16,6 +16,6 @@
 <img src="https://qimby.net/cache/5721e335/av56c62cd20866dc23d3e.jpeg" height="400">
 </p>
 
-###### _Abb.1: Wurzelfreier, ebener Radweg. Schwanthalerhöhe, München. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
-###### _Abb.2: Höhenausgleich Nordradweg Olympiapark, München. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
+###### _Abb.1: Wurzelfreier, ebener Radweg. Schwanthalerhöhe, München. Image Credits: [MunichWays](https://www.munichways.de) Lizenz: CC0 1.0 Universal_
+###### _Abb.2: Höhenausgleich Nordradweg Olympiapark, München. Image Credits: [MunichWays](https://www.munichways.de) Lizenz: CC0 1.0 Universal_
 ###### _Abb.3: https://qimby.net/image/909/abgeflachtes-altstadtpflaster-in-kopenhagen Lizenz: CC0 1.0 Universal_
