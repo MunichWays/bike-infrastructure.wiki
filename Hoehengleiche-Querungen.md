@@ -1,6 +1,8 @@
 # Höhengleiche Querungen für den Fußverkehr in Anwohnerstraßen
 In Verbindung mit Fahrbahnverengungen, sogenannte "Gehwegnasen" sind sie auch für den Radverkehr attraktiv, wenn sie mit ausreichend flacher Steigung und weichen Übergängen ausgeführt sind. Sie verhindern effektiv überhöhte Geschwindigkeiten und tragen zur Verkehrsberuhigung bei. 
 
+Je nach Fahrbahnbreite kombinierbar als versetzte, einseitige Fahrbahnverengung. 
+
 <p align="center">
 <a href="https://www.mapillary.com/app/?pKey=491843585496287" target="_blank"><img src="https://www.munichways.com/img/infra/Fahrradfreundliche-Bremsschwellen-Blutenburgstr.jpg" height="400"></a>
 <br>
