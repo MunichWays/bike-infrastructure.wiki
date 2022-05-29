@@ -30,7 +30,7 @@ Farbe macht das Angebot an attraktiven Radwegen für jeden sichtbar und kann zud
 <a href="https://www.mapillary.com/app/?pKey=234884088654955" target="_blank">
 <img src="https://www.munichways.com/img/infra/vom-Fußverkehr-getrennt_vorher-nachher_Lindau.png" height="600"></a>
 
-_Abb.1/2: Hildachstraße in München, MunichWays/Mapillary, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
+_Abb.1/2: Hildachstraße in München, [MunichWays](https://www.munichways.de/infrastruktur-elemente)/Mapillary, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
 
-_Abb.3/4: Lindau am Bodensee, MunichWays/Mapillary, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
+_Abb.3/4: Lindau am Bodensee, [MunichWays](https://www.munichways.de/infrastruktur-elemente)/Mapillary, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
 
