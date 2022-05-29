@@ -18,5 +18,5 @@ Die Querung von Nebenstraßen oder Ein- und Ausfahrten ist ohne Höhenveränderu
 Höhenausgleich Nordradweg Willi-Gebhard-Ufer am Olympiapark, München. 
 </p>
 
-_Image Credits: MunichWays, Lizenz: CC0 1.0 Universal_
+_Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
 
