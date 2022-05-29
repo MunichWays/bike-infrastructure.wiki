@@ -8,4 +8,4 @@ Literaturempfehlungen:
 
 [München, offizielles Stadtportal](https://www.muenchen.de/rathaus/Stadtverwaltung/Kreisverwaltungsreferat/Verkehr/Radln-in-Muenchen/Oeffnung-von-Einbahnstrassen.html)
 
-###### _Abb.1: Öffnung einer Einbahnstraße, Kazmairstraße, München. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_ 
+###### _Abb.1: Öffnung einer Einbahnstraße, Kazmairstraße, München. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_ 
