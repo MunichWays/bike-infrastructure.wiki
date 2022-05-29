@@ -23,3 +23,5 @@ Farbe macht das Angebot an attraktiven Radwegen für jeden sichtbar und kann zud
 </p>
 
 ###### _Abb.1/2: Erkennbarkeit und Abgrenzung, Fahrradwege grün. Image Credits: [Holger Quick](https://www.radentscheidmuenchen.de/auf-gruenen-bahnen-durch-die-stadt/) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
+
+[MunichWays](https://www.munichways.de/infrastruktur-elemente)
