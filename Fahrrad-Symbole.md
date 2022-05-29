@@ -14,4 +14,4 @@ _[RadlVorrang-Netz München](https://www.munichways.de/radlvorrangnetz/)_
 
 ## Einzelnachweise
 
-###### _Abb.1: Fahrrad-Symbol und Richtungspfeile geradeaus rechts, München, Kapuzinerstr. Image Credits: [MunichWays](https://www.munichways.de) Lizenz: CC0 1.0 Universal_
+###### _Abb.1: Fahrrad-Symbol und Richtungspfeile geradeaus rechts, München, Kapuzinerstr. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
