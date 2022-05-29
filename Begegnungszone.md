@@ -18,4 +18,4 @@ In der Schweiz kennzeichnet das Schild „Begegnungszone“ Straßen in Wohn- od
 
 Die Anforderungen an die Umgestaltung sind relativ gering: Zwingend vorgeschrieben ist u. a., dass durch Tore oder torähnliche Situationen der Übergang in die Begegnungszone verdeutlicht wird. Gemeinden haben bei der Anordnung von flankierenden Maßnahmen zur Verkehrsberuhigung größtmögliche Freiheiten. Nach spätestens einem Jahr sind die realisierten Maßnahmen auf ihre Wirksamkeit zu überprüfen. Zu wenig wirksame Maßnahmen müssen nachgebessert werden
 
-###### _Abb.2: "Shared Space" gemeinsame Nutzung Quartierplatz Schwanthalerhöhe, München. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
+###### _Abb.2: "Shared Space" gemeinsame Nutzung Quartierplatz Schwanthalerhöhe, München. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
