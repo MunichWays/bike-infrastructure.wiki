@@ -4,7 +4,7 @@
 <p align="center">
 <img src="https://www.munichways.com/img/infra/Geschützer-Radfahrstreifen_Brienner-Straße_2022-05.jpg" height="400">
 <br>
-Eine ersten Protected Bikelanes in München als Pilotversuch in der Brienner Straße im Mai 2022.
+Eine der ersten Protected Bikelanes in München als Pilotversuch in der Brienner Straße im Mai 2022.
 </p>
 
 - Sie sollen das Überfahren durch Kraftfahrzeuge erschweren und das Sicherheitsempfinden der Radfahrenden spürbar erhöhen.
