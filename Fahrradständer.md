@@ -10,3 +10,5 @@ Literaturempfehlungen:
 
 ###### _Abb.1: Fahrradanlehnbügel in der Weseler Einkaufsstraße. Image Credits: [QIMBY](https://qimby.net/image/971/fahrradanlehnbugel-in-der-weseler-einkaufsstrasse) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
 ###### _Text: Global Street Design Guide, National Association of City Transportation Officials NACTO, 2013. p.97._ 
+
+[MunichWays](https://www.munichways.de/infrastruktur-elemente)
