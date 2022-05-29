@@ -15,3 +15,5 @@ Hierunter fallen zum Beispiel sogenannte "Bettelampeln" (Bedarfsampeln).
 [Artikel radkolumne - Die Bettelampel muss weg](https://radkolumne.de/bettelampe)
 
 ###### _Abb.1: Fahrradampel. Image Credits: [QIMBY](https://qimby.net/image/1094/fahrradampel) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
+
+[MunichWays](https://www.munichways.de/infrastruktur-elemente)
