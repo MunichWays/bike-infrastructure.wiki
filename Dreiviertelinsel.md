@@ -32,4 +32,6 @@ In der Verkehrsplanung ist meist der motorisierte Verkehr die unerwünschte Verk
 
 * Beispiel Dreiviertelinsel, Göttingen, Image Credits: Mapillary. Lizenz: CC BY-SA 4.0, <a href="https://www.mapillary.com/map/im/LffInV9C7TocVIfrg0lFpQ" target="_blank"> Link zu Mapillary </a>
 
+[MunichWays](https://www.munichways.de/infrastruktur-elemente)
+
 
