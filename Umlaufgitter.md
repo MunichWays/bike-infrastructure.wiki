@@ -35,6 +35,6 @@ _[ADFC_Positionspapier_Umgang_Poller_Umlaufsperren](https://www.adfc.de/fileadmi
 
 ## Einzelnachweise
 
-###### _Abb.1: Radlfreundliche Umlaufgitter in München, Dachauer Straße BA10 Moosach. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
-###### _Abb.2: Radlfreundliche Umlaufgitter in Planegg, Bruggergangerl. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
-###### _Abb.3: Radlfreundliche Umlaufgitter in Baesweiler bei Aachen. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
+###### _Abb.1: Radlfreundliche Umlaufgitter in München, Dachauer Straße BA10 Moosach. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
+###### _Abb.2: Radlfreundliche Umlaufgitter in Planegg, Bruggergangerl. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
+###### _Abb.3: Radlfreundliche Umlaufgitter in Baesweiler bei Aachen. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
