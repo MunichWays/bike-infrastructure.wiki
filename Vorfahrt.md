@@ -21,4 +21,4 @@ Stopps sind für Radfahrende ein fundamentaler Unterschied im Vergleich zu 4-rä
 </p>
 
 ###### _Abb.1: Bevorrechtigte Fahrradstraße. Original Image Credits: [QIMBY](https://qimby.net/image/1483/bevorrechtigte-fahrradstrasse) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
-###### _Abb.2: Radler*innen lieben möglichst wenig Stopps Sticker. Image Credits: [Munichways](https://www.munichways.com/) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
+###### _Abb.2: Radler*innen lieben möglichst wenig Stopps Sticker. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
