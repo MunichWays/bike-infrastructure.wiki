@@ -11,5 +11,5 @@ Eine der ersten Protected Bikelanes in München als Pilotversuch in der Brienner
 - Die Schutzeinrichtungen werden je nach Art entweder auf der Fahrstreifenbegrenzung oder im Bereich des Sicherheitstrennstreifens auf dem Fahrbahnbelag angebracht.
 - An Einmündungen und Grundstückszufahrten wird die Schutzeinrichtung unterbrochen.
 
-_Image Credits: MunichWays, Lizenz: CC0 1.0 Universal_
+_Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
 
