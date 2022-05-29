@@ -10,5 +10,5 @@ Insbesondere für ältere Personen oder Personen mit Kindern in Kindersitzen vor
 <img src="https://www.munichways.com/img/infra/Fußstütze_Kapuzinerstraße_20180420_klein.jpg" height="400">
 </p>
 
-###### _Abb.2: Kapuzinerstraße in München. Image Credits: [MunichWays](https://www.munichways.com) Lizenz: CC0 1.0 Universal_
+###### _Abb.2: Kapuzinerstraße in München. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
 
