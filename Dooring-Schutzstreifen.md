@@ -20,4 +20,4 @@ werden. Dieser schützt Radfahrende vor sich öffnenden Autotüren.
 
 
 ###### _Abb.1: "Dooring-Schutzstreifen" Schloßstraße in Ludwigshafen am Bodensee. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente) Lizenz: CC0 1.0 Universal_
-###### _Abb.1: "Dooring-Schutzstreifen" Clemensstraße in München. Image Credits: [Mappilary](https://www.Mappilary.com) Lizenz: CC0 1.0 Universal_
+###### _Abb.1: "Dooring-Schutzstreifen" Clemensstraße in München. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
