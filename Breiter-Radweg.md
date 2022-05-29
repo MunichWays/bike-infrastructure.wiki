@@ -47,6 +47,6 @@ Breite Radwege stellen eine erhebliche Verbesserung für mobilitätseingeschrän
 <img src="https://www.munichways.com/img/infra/Rollstuhlfahrer-8-80-Kopenhagen.jpg" height="200">
 
 
-###### _App.1-3. MunichWays (Lizenz: Creative Commons CC0 1.0 Universell-Lizenz)_ 
+###### _App.1-3. [MunichWays](https://www.munichways.de/infrastruktur-elemente) (Lizenz: Creative Commons CC0 1.0 Universell-Lizenz)_ 
 
 ###### _Abb.4: Die Lonnekerspoorlaan mit einer breiten Busspur und einem breiten Radweg quert Enschede Roombeek (NL). Original Image Credits: [QIMBY](https://qimby.net/image/488/die-lonnekerspoorlaan-mit-einer-breiten-busspur-und-einem-breiten-radweg-quert-enschede-roombeek-nl) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
