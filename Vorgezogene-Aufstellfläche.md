@@ -27,3 +27,4 @@ Literaturempfehlungen:
 ###### _-Nacto Urban Street Design Guide, National Association of City Transportation Officials NACTO, 2013_
 ###### _-District Department of Transportation, W. D. (2012). Bicycle Facility Evaluation. Washington, DC: District Department of Transportation_
 
+[MunichWays](https://www.munichways.de/infrastruktur-elemente)
