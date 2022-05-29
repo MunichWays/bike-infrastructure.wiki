@@ -7,5 +7,5 @@ Beispiele in München sind Lothstraße, wo der der Busfahrer die Schranke selbst
 <img src="https://user-images.githubusercontent.com/50057640/75044092-55047c00-54c1-11ea-8d4d-9abf91d329cb.jpg" height="300">
 </p>
 
-###### _Abb.1: Lothstraße, München. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
-###### _Abb.2: Nußbaumstraße, München. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
+###### _Abb.1: Lothstraße, München. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
+###### _Abb.2: Nußbaumstraße, München. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
