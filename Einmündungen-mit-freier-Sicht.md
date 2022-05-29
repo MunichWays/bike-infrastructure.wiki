@@ -13,6 +13,6 @@ Im Bild unten (Riesenfeldstraße, München) wurden ehemalige Parkplätze durch P
 <img src="https://user-images.githubusercontent.com/50057640/75046771-01486180-54c6-11ea-8ad5-7a54417c3a68.jpg" height="305">
 </p>
 
-###### _Abb.1: Augustenstraße-Zieblandstraße, München. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
-###### _Abb.2: unverparkbare Einmündung, Amsterdam. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
-###### _Abb.3: Riesenfeldstraße, München. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
+###### _Abb.1: Augustenstraße-Zieblandstraße, München. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
+###### _Abb.2: unverparkbare Einmündung, Amsterdam. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
+###### _Abb.3: Riesenfeldstraße, München. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
