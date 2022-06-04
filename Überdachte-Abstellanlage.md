@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<img src="https://www.munichways.com/img/infra/Rad Safe Icking,Modul.jpg" height="400">
+<img src="https://www.munichways.com/img/infra/Rad-Safe-Icking-Modul.jpg" height="400">
 </p>
 
 <p align="center">
