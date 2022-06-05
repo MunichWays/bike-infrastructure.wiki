@@ -16,4 +16,4 @@
 
 ###### _Abb.1: Fahrradabstellanlagen vor dem Schwerter Bahnhof. Image Credits: [QIMBY](https://qimby.net/image/765/fahrradabstellanlagen-vor-dem-schwerter-bahnhof) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
 
-[MunichWays](https://www.munichways.de/infrastruktur-elemente)
+###### _Abb.2/3: Fahrradabstellanlagen Icking am Bahnhof. Image Credits: [MunichWays / Isabel Imhof](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_ 
