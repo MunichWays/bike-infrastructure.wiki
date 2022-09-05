@@ -2,7 +2,7 @@
 - Zum Schutz gegen Befahren durch Kraftfahrzeuge oder unrechtmäßiges Parken sind geschützte Radfahrstreifen zusätzlich durch Schutzelemente von der Fahrbahn getrennt.
 
 <p align="center">
-<img src="https://www.munichways.com/img/infra/Geschützer-Radfahrstreifen_Brienner-Straße_2022-05.jpg" height="400">
+<img src="https://www.munichways.de/img/infra/Geschützer-Radfahrstreifen_Brienner-Straße_2022-05.jpg" height="400">
 <br>
 Eine der ersten Protected Bikelanes in München als Pilotversuch in der Brienner Straße im Mai 2022.
 </p>
