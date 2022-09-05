@@ -14,7 +14,7 @@ Deshalb ist der Ausbau von separaten Fahrradampeln mit einer Gelbphase nötig, d
 Positive Beispiele aus anderen Ländern sind ein rückläufiger Sekundenzähler oder ein Blinken des Fußgänger- bzw. Radsymbols, das signalisiert, dass die Ampel gleich umspringt.
 
 <p align="center">
-<img src="https://www.munichways.com/img/infra/Ampel-Herzen-grün.jpg">
+<img src="https://www.munichways.de/img/infra/Ampel-Herzen-grün.jpg">
 </p>
 
 
