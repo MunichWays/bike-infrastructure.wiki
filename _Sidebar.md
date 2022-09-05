@@ -1,5 +1,5 @@
 <p align="right">
-<img src="https://www.munichways.com/wp-content/uploads/2020/11/MunichWays_Logo_Web_72dpi.png" height="70">
+<img src="https://www.munichways.de/wp-content/uploads/2020/11/MunichWays_Logo_Web_72dpi.png" height="70">
 </p>
 
 # 1. Sichere, breite und komfortable Radverkehrsanlagen
