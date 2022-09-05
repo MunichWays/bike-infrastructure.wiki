@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://www.munichways.com/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="500">
+<img src="https://www.munichways.de/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="500">
 </p>
 
 ###### _Abb.1: Dreiviertelinsel, München, Pressburger-Strasse. Image Credits: MunichWays. Lizenz: CC0 1.0 Universal_
