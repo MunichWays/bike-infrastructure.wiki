@@ -3,7 +3,7 @@
 Gemeinsame Nutzung, auch Shared Space genannt
 
 <p align="center">
-<img src="https://www.munichways.com/img/infra/Begegungszone-Spielstrasse.jpg" height="300">
+<img src="https://www.munichways.de/img/infra/Begegungszone-Spielstrasse.jpg" height="300">
 </p>
 
 <p align="center">
