@@ -17,7 +17,7 @@
 Stopps sind für Radfahrende ein fundamentaler Unterschied im Vergleich zu 4-rädrigen Kraftfahrzeugen. Wenn Radfahrende anhalten müssen, verlieren sie ihr sogenanntes Momentum. Das Gleichgewicht geht verloren und ein Fuß muss auf den Boden gesetzt werden. Beim Anfahren muss mit eigener Muskelkraft fahrt aufgenommen werden, um wieder in Balance zu gelangen.
 
 <p align="center">
-<img src="https://www.munichways.com/wp-content/uploads/2020/03/Aufkleber_MunichWays_wenig-stopps.png" height="250">
+<img src="https://www.munichways.de/wp-content/uploads/2020/03/Aufkleber_MunichWays_wenig-stopps.png" height="250">
 </p>
 
 [**Gleichberechtige Vorfahrt Radverkehr – Kreuzungen verkehrsgerecht umbauen**](https://www.munichways.de/vorfahrt-radverkehr/) 
