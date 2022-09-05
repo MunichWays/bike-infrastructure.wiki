@@ -2,10 +2,10 @@
 <br>
 
 <p align="center">
-<img src="https://www.munichways.com/img/vom-fussverkehr-getrennt_gruen.png" height="400">
+<img src="https://www.munichways.de/img/vom-fussverkehr-getrennt_gruen.png" height="400">
 
 <a href="https://www.mapillary.com/map/im/SpXxPDlwq0WHVGn5b2DJQY" target="_blank">
-<img src="https://www.munichways.com/img/Vom-Fussverkehr-getrennter-Radweg_Hildachstraße_2020-09-27.png" height="400"></a>
+<img src="https://www.munichways.de/img/Vom-Fussverkehr-getrennter-Radweg_Hildachstraße_2020-09-27.png" height="400"></a>
 </p>
 
 <a href="https://www.mapillary.com/map/im/SpXxPDlwq0WHVGn5b2DJQY" target="_blank"> Link zu Mappilary Straßenansichten </a>
@@ -28,7 +28,7 @@ Farbe macht das Angebot an attraktiven Radwegen für jeden sichtbar und kann zud
 # Klare Trennung von Fuß- und Radwegen (Lindau vorher/nachher)
 
 <a href="https://www.mapillary.com/app/?pKey=234884088654955" target="_blank">
-<img src="https://www.munichways.com/img/infra/vom-Fußverkehr-getrennt_vorher-nachher_Lindau.png" height="600"></a>
+<img src="https://www.munichways.de/img/infra/vom-Fußverkehr-getrennt_vorher-nachher_Lindau.png" height="600"></a>
 
 _Abb.1/2: Hildachstraße in München, [MunichWays](https://www.munichways.de/infrastruktur-elemente)/Mapillary, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
 
