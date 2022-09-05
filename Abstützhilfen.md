@@ -7,7 +7,7 @@ Insbesondere für ältere Personen oder Personen mit Kindern in Kindersitzen vor
 ###### _Abb.1: C93 Allerødruten Radschnellweg Kopenhagen. Image Credits: [QIMBY](https://qimby.net/image/891/c93-allerodruten-radschnellweg-kopenhagen) Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
 
 <p align="center">
-<img src="https://www.munichways.com/img/infra/Fußstütze_Kapuzinerstraße_20180420_klein.jpg" height="400">
+<img src="https://www.munichways.de/img/infra/Fußstütze_Kapuzinerstraße_20180420_klein.jpg" height="400">
 </p>
 
 ###### _Abb.2: Kapuzinerstraße in München. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
