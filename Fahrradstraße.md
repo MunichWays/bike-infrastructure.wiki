@@ -24,14 +24,14 @@ Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende 
 * <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradfreundliche-Bremsschwellen"> **Fahrradfreundliche-Bremsschwellen** </a>
 
 <p align="center">
-<a href="https://www.mapillary.com/app/?pKey=491843585496287" target="_blank"><img src="https://www.munichways.com/img/infra/Fahrradfreundliche-Bremsschwellen-Blutenburgstr.jpg" height="400"></a>
+<a href="https://www.mapillary.com/app/?pKey=491843585496287" target="_blank"><img src="https://www.munichways.de/img/infra/Fahrradfreundliche-Bremsschwellen-Blutenburgstr.jpg" height="400"></a>
 <br>
 Fahrradfreundliche niedrige Bremsschwelle mit weichen Übergängen und Fahrbahnverengung durch Bäume in der <a href="https://www.mapillary.com/app/?pKey=491843585496287" target="_blank">Blutenburgstraße </a> in München.
 </p>
 
 <br>
 <p align="center">
-<img src="https://www.munichways.com/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="400">
+<img src="https://www.munichways.de/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="400">
 <br>
 Dreiviertelinsel in der Pressburger-Straße in München. 
 <p>
@@ -44,20 +44,20 @@ Dreiviertelinsel in der Pressburger-Straße in München.
 **Orientierung und Sicherheit durch Markierungen**
 - [Dooring Zonen](https://github.com/MunichWays/bike-infrastructure/wiki/Dooring-Schutzstreifen) abmarkieren gibt Orientierung und Sicherheit
 - [Trennung Fuß-Radverkehr](https://github.com/MunichWays/bike-infrastructure/wiki/Vom-Fu%C3%9Fverkehr-getrennter-Radweg) gibt Orientierung und schafft Entspannung
-- [Rad Symbole und Pfeile an Abzweigungen](https://www.munichways.com/img/infra/Vom-Fußverkehr-getrennter-Radweg_Lindau_2021.jpg)  geben Orientierung und heben das Radnetz hervor
+- [Rad Symbole und Pfeile an Abzweigungen](https://www.munichways.de/img/infra/Vom-Fußverkehr-getrennter-Radweg_Lindau_2021.jpg)  geben Orientierung und heben das Radnetz hervor
 
 * Beispiel Abmarkierung Dooring Zone
 
 <p align="center">
 <a href="https://www.mapillary.com/app/?pKey=548532822927104" target="_blank">
-<img src="https://www.munichways.com/img/infra/Dooring-Zone-abmarkiert_Mapillary_Schloßstraße_Friedrichshafen.jpg" height="400"></a>
+<img src="https://www.munichways.de/img/infra/Dooring-Zone-abmarkiert_Mapillary_Schloßstraße_Friedrichshafen.jpg" height="400"></a>
 </p>
 
 **Fahrradzone:**
 
 
 <p align="center">
-<img src="https://www.munichways.com/img/infra/FahrradZone-Schild.jpg" height="200">
+<img src="https://www.munichways.de/img/infra/FahrradZone-Schild.jpg" height="200">
 </p>
 
 Analog zu Tempo-30-Zonen können die Kommunen künftig Fahrradzonen einrichten. Hier sind nur Radfahrer erlaubt, außer ein Zusatzschild gibt die Zone auch für andere Verkehrsteilnehmer frei. Die Höchstgeschwindigkeit beträgt 30 km/h. Der Radverkehr darf weder gefährdet noch behindert werden.
