@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://www.munichways.de/img/infra/Sonnenstraße-grün_Holger-Quick.jpg" height="600"></a>
+<img src="https://www.munichways.de/img/infra/Sonnenstraße-grün_Holger-Quick.jpg" height="400"></a>
 </p>
 
 Selbsterklärende Wegeführung durch einheitlich eingefärbte Radwege.
