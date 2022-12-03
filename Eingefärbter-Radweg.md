@@ -21,15 +21,16 @@ Farbe macht das Angebot an attraktiven Radwegen für jeden sichtbar und kann zud
 Farbe jenseits von subjektivem Gefallen und emotionalen Befindlichkeiten
 
 * **Farbige Radwege - Gefahrenstellen aus Sicht der Autofahrer**
+
 Bei der Anlage von sicheren Fahrradwegen ist die Kennzeichnung von besonderen Gefahrenstellen besonders wichtig.
 Die Wirkung dieser Markierungen auf Autofahrer sollte durch die Einfärbung der Radwege nicht abgeschwächt werden
 * **Farbige Radwege - Gefahrenstellen aus Sicht der Radfahrer**
+
 Markierungen von Radwegen in Gefahrenbereichen sind nicht nur auf Autofahrer ausgerichtet, sondern sollen auch eine gute Sig-
-nalwirkung auf die Fahrradfahrer selbst haben, damit sie an diesen Stellen ihre Aufmerksamkeit erhöhen und verstärkt auf Fahr-
-fehler von Autofahrern achten.
+nalwirkung auf die Fahrradfahrer selbst haben, damit sie an diesen Stellen ihre Aufmerksamkeit erhöhen und verstärkt auf Fahrfehler von Autofahrern achten.
 * **Sichtbarkeit und Abgrenzung zu anderen Verkehrsteilnehmern**
-Ganzflächig eingefärbte Fahrradwege haben zum Ziel, diese möglichst unter allen Witterungs- und Lichtbedingungen deutlich sichtbar von anderen Verkehrsflächen wie Autospuren und Gehwege abzugrenzen und damit die Gefahr von Konflikten zu redu-
-zieren.
+
+Ganzflächig eingefärbte Fahrradwege haben zum Ziel, diese möglichst unter allen Witterungs- und Lichtbedingungen deutlich sichtbar von anderen Verkehrsflächen wie Autospuren und Gehwege abzugrenzen und damit die Gefahr von Konflikten zu reduzieren.
 
 [Download Präsention Radentscheid München](https://drive.google.com/file/d/1fyeCUZQQZPfmrnXmzWYgvQ7S0m3Oxm88/view?usp=sharing)
 
