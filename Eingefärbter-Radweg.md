@@ -6,7 +6,8 @@ Selbsterklärende Wegeführung durch einheitlich eingefärbte Radwege.
 Das Radvorrangnetz wird zusätzlich optisch hervorgehoben, wenn es  keine Lücken oder stressige Abschnitte gibt.  Zum Beispiel durch weiß/blaue Punkte oder ein blaues Band.
 
 Radentscheid München:
-[**Die Farbe der Münchner Fahrradwege**](https://www.radentscheidmuenchen.de/auf-gruenen-bahnen-durch-die-stadt/)
+[**Die Farbe der Münchner Fahrradwege**](https://drive.google.com/file/d/1fyeCUZQQZPfmrnXmzWYgvQ7S0m3Oxm88/view?usp=sharing)
+
 
 Warum farbige Fahrradwege?
 Farbe macht das Angebot an attraktiven Radwegen für jeden sichtbar und kann zudem über die Farbgebung eine mitreißende, positive Vision der Stadt der Zukunft bei den Menschen verankern.
