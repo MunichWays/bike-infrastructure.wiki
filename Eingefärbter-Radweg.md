@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://www.radentscheidmuenchen.de/wp-content/uploads/2020/07/Bavariaring-Gr%C3%BCn-1-845x321.jpg" height="400">
+<img src="https://www.munichways.de/img/infra/Sonnenstraße-grün_Holger-Quick.jpg" height="600"></a>
 </p>
 
 Selbsterklärende Wegeführung durch einheitlich eingefärbte Radwege.
@@ -20,6 +20,7 @@ Farbe macht das Angebot an attraktiven Radwegen für jeden sichtbar und kann zud
 [Download Präsention Radentscheid München](https://www.radentscheidmuenchen.de/downloads/RADENTSCHEID-M%C3%9CNCHEN-Die-Farbe-der-M%C3%BCnchner-Radwege.pdf)
 
 <p align="center">
+<img src="https://www.radentscheidmuenchen.de/wp-content/uploads/2020/07/Bavariaring-Gr%C3%BCn-1-845x321.jpg" height="400">
 <img src="https://www.radentscheidmuenchen.de/wp-content/uploads/2020/07/Baldeplatz-Radsicht-Gr%C3%BCn-845x321.jpg" height="400">
 </p>
 
