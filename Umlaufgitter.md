@@ -30,7 +30,9 @@ _Baesweiler bei Aachen:_
 ## Weblinks
 
 _[Wikipedia Umlaufgitter#Mindestbreiten](https://de.wikipedia.org/wiki/Umlaufgitter#Mindestbreiten)_
- 
+
+_[Barrierefreiheit im Radverkehr? Das Drängelgitter und seine Alternativen.](https://adfc-tk.de/2020/11/barrierefreiheit-im-radverkehr-das-draengelgitter-und-seine-alternativen/)_ 
+
 _[ADFC_Positionspapier_Umgang_Poller_Umlaufsperren](https://www.adfc.de/fileadmin/user_upload/Expertenbereich/Touristik_und_Hotellerie/Positionspapiere/ADFC_Positionspapier_Umgang_Poller_Umlaufsperren.pdf)_
 
 ## Einzelnachweise
