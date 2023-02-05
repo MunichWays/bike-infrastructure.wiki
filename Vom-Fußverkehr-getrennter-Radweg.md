@@ -1,4 +1,4 @@
-# Intuitive Wegeführung mit durchgehend eingefärbten Radwegen. Konfliktfrei durch klare Trennung vom Fußverkehr.
+## Intuitive Wegeführung mit durchgehend eingefärbten Radwegen. Konfliktfrei durch klare Trennung vom Fußverkehr.
 <br>
 
 <p align="center">
@@ -7,6 +7,8 @@
 <a href="https://www.mapillary.com/map/im/SpXxPDlwq0WHVGn5b2DJQY" target="_blank">
 <img src="https://www.munichways.de/img/Vom-Fussverkehr-getrennter-Radweg_Hildachstraße_2020-09-27.png" height="400"></a>
 </p>
+
+_Abb.1/2: Hildachstraße in München, [MunichWays](https://www.munichways.de/infrastruktur-elemente)/Mapillary, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
 
 <a href="https://www.mapillary.com/map/im/SpXxPDlwq0WHVGn5b2DJQY" target="_blank"> Link zu Mappilary Straßenansichten </a>
 
@@ -25,6 +27,7 @@ Farbe macht das Angebot an attraktiven Radwegen für jeden sichtbar und kann zud
 
 [Download Präsention Radentscheid München](https://www.radentscheidmuenchen.de/downloads/RADENTSCHEID-M%C3%9CNCHEN-Die-Farbe-der-M%C3%BCnchner-Radwege.pdf)
 
+## Gemeinsame Fuß-/Radwege
 Gemeinsame Fuß-/Radwege sollten als solche klar zu erkennen sein. Jeder der beiden Verkehrsarten sollte eine Hälfte des Weges zugewiesen werden. Das schafft ein besseres Bewusstsein und vermindert mögliche Konflikte. Selbst bei zu schmalen gemeinsamen Wegen ermöglicht es eine Entflechtung in vielen Einzelfällen, z. B. im Begegnungsverkehr von nur einem zu Fußgehenden mit einem Radfahrenden.
 Mögliche Maßnahmen:
 - Mittellinie, bei ausreichender Breite durchgezogen, sonst gestrichelt
@@ -34,12 +37,10 @@ Mögliche Maßnahmen:
 - Grünfärbung Radweg Anteil bei ausreichender Breite
 
 
-# Klare Trennung von Fuß- und Radwegen (Lindau vorher/nachher)
+# Optische Trennung von Fuß- und Radwegen (Lindau vorher/nachher)
 
 <a href="https://www.mapillary.com/app/?pKey=234884088654955" target="_blank">
 <img src="https://www.munichways.de/img/infra/vom-Fußverkehr-getrennt_vorher-nachher_Lindau.png" height="600"></a>
 
-_Abb.1/2: Hildachstraße in München, [MunichWays](https://www.munichways.de/infrastruktur-elemente)/Mapillary, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
-
-_Abb.3/4: Lindau am Bodensee, [MunichWays](https://www.munichways.de/infrastruktur-elemente)/Mapillary, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
+_Abb.: Lindau am Bodensee, [MunichWays](https://www.munichways.de/infrastruktur-elemente)/Mapillary, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
 
