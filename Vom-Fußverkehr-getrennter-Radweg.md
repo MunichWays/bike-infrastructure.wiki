@@ -41,12 +41,13 @@ Mögliche Maßnahmen:
 ### Optische Trennung von Fuß- und Radwegen 
 
 Beispiel Kiel, pragmatisch auf einer Brücke:
+
 <img src="https://www.munichways.de/img/infra/Radsymbol-Fuss-Symbol-gemeinsamer-Fuss-Radweg_20220927_Kiel.jpg" height="300"></a>
 
 _Abb.: Brücke in Kiel, [MunichWays](https://www.munichways.de/infrastruktur-elemente)/, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
 
+Beispiel Lindau vorher/nachher:
 
-Lindau vorher/nachher:
 <a href="https://www.mapillary.com/app/?pKey=234884088654955" target="_blank">
 <img src="https://www.munichways.de/img/infra/vom-Fußverkehr-getrennt_vorher-nachher_Lindau.png" height="600"></a>
 
