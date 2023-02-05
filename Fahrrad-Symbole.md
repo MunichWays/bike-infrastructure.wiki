@@ -7,6 +7,8 @@ Schilder für die Richtung und Entfernung sind gut und wichtig - gut wahrnehmbar
 
 _München, Kapuzinerstr_
 
+siehe auch [Vom Fußverkehr getrennter Radweg](https://github.com/MunichWays/bike-infrastructure/wiki/Vom-Fu%C3%9Fverkehr-getrennter-Radweg)
+
 
 ## Weblinks
 
