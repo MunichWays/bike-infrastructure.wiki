@@ -1,4 +1,5 @@
-## Intuitive Wegeführung mit durchgehend eingefärbten Radwegen. Konfliktfrei durch klare Trennung vom Fußverkehr.
+## Baulich getrennte Fuß- und Radwege
+### Intuitive Wegeführung mit durchgehend eingefärbten Radwegen. Konfliktfrei durch klare Trennung vom Fußverkehr.
 <br>
 
 <p align="center">
@@ -37,8 +38,12 @@ Mögliche Maßnahmen:
 - Grünfärbung Radweg Anteil bei ausreichender Breite
 
 
-# Optische Trennung von Fuß- und Radwegen (Lindau vorher/nachher)
+### Optische Trennung von Fuß- und Radwegen 
 
+Beispiel Kiel, pragmatisch auf einer Brücke:
+<img src="https://www.munichways.de/img/infra/Radsymbol-Fuss-Symbol-gemeinsamer-Fuss-Radweg_20220927_Kiel.jpg" height="600"></a>
+
+Lindau vorher/nachher:
 <a href="https://www.mapillary.com/app/?pKey=234884088654955" target="_blank">
 <img src="https://www.munichways.de/img/infra/vom-Fußverkehr-getrennt_vorher-nachher_Lindau.png" height="600"></a>
 
