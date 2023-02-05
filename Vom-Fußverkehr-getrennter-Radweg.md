@@ -40,13 +40,22 @@ Mögliche Maßnahmen:
 
 ### Optische Trennung von Fuß- und Radwegen 
 
-Beispiel Kiel, pragmatisch auf einer Brücke:
+Pragmatisches Beispiel in Kiel auf einer Brücke:
 
-<img src="https://www.munichways.de/img/infra/Radsymbol-Fuss-Symbol-gemeinsamer-Fuss-Radweg_20220927_Kiel.jpg" height="300"></a>
+<img src="https://www.munichways.de/img/infra/Radsymbol-Fuss-Symbol-gemeinsamer-Fuss-Radweg_20220927_Kiel.jpg" height="300">
 
-_Abb.: Brücke in Kiel, [MunichWays](https://www.munichways.de/infrastruktur-elemente)/, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
+_Abb.: Brücke in Kiel, [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
 
-Beispiel Lindau vorher/nachher:
+Schwieriges Beispiel in München in einer Unterführung mit enger Kurve:
+
+<a href="https://www.mapillary.com/app/?pKey=635746237703965" target="_blank">
+<img src="https://www.munichways.de/img/infra/Konfliktzone-Fuss-Rad-unterführung-Candidstr_Mapillary-02.jpg" height="300"></a>
+
+_Abb.: Unterführung Candidstr. in München, [MunichWays](https://www.munichways.de/infrastruktur-elemente)/Mapillary, Lizenz: Creative Commons CC0 1.0 Universell-Lizenz._ 
+
+
+
+Gutes Beispiel in Lindau mit begrenztem Platz am Bodensee (vorher/nachher):
 
 <a href="https://www.mapillary.com/app/?pKey=234884088654955" target="_blank">
 <img src="https://www.munichways.de/img/infra/vom-Fußverkehr-getrennt_vorher-nachher_Lindau.png" height="600"></a>
