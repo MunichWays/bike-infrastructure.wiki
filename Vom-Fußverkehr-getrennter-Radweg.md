@@ -25,6 +25,15 @@ Farbe macht das Angebot an attraktiven Radwegen für jeden sichtbar und kann zud
 
 [Download Präsention Radentscheid München](https://www.radentscheidmuenchen.de/downloads/RADENTSCHEID-M%C3%9CNCHEN-Die-Farbe-der-M%C3%BCnchner-Radwege.pdf)
 
+Gemeinsame Fuß-/Radwege sollten als solche klar zu erkennen sein. Jeder der beiden Verkehrsarten sollte eine Hälfte des Weges zugewiesen werden. Das schafft ein besseres Bewusstsein und vermindert mögliche Konflikte. Selbst bei zu schmalen gemeinsamen Wegen ermöglicht es eine Entflechtung in vielen Einzelfällen, z. B. im Begegnungsverkehr von nur einem zu Fußgehenden mit einem Radfahrenden.
+Mögliche Maßnahmen:
+- Mittellinie, bei ausreichender Breite durchgezogen, sonst gestrichelt
+- Radymbol links, Fußverkehr Symbol rechts
+- Richtungspfeile bei Zweirichtungsradwegen
+- Rotfärbung an besonderen Gefahrenstellen (Beispiel Unterführung Candidstr.)
+- Grünfärbung Radweg Anteil bei ausreichender Breite
+
+
 # Klare Trennung von Fuß- und Radwegen (Lindau vorher/nachher)
 
 <a href="https://www.mapillary.com/app/?pKey=234884088654955" target="_blank">
