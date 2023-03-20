@@ -31,7 +31,9 @@ siehe auch [Vom Fußverkehr getrennter Radweg](https://github.com/MunichWays/bik
 ## Weblinks
 
 _[RadlVorrang-Netz München](https://www.munichways.de/radlvorrangnetz/)_
+
 _[Forschungsbericht Bergische Universität und Wuppertal Technische Universität Dresden im Juni 2021]( https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Forschung/Projekte/Forschungsbericht_Piktogramme__3_.pdf)_
+
 _[Süddeutsche Zeitung: Neubiberg: Cramer-Klett-Straße](https://www.sueddeutsche.de/muenchen/landkreismuenchen/neubiberg-cramer-klett-strasse-fahrradstrasse-piktogramme-1.5770251)_
 
 ## Einzelnachweise
