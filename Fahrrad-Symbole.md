@@ -2,7 +2,25 @@
 
 Schilder für die Richtung und Entfernung sind gut und wichtig - gut wahrnehmbare Markierungen auf der Fahrbahn sind besser. Der Verlauf des [RadlVorrang-Netzes](https://www.munichways.de/radlvorrangnetz/) muss für Radler*innen gut erkennbar sein. Besonders an Kreuzungen und auf Nebenstrecken müssen die RadlVorrang-Strecken durch Fahrbahnmarkierungen deutlich sichtbar sein.
 
-## Beispiel 1 - optisch gut integriert
+Forschungsbericht Bergische Universität Wuppertal und Technische Universität Dresden im Juni 2021: [„Radfahren bei beengten Verhältnissen – Wirkung von Piktogrammen und Hinweisschildern auf Fahrverhalten und Verkehrssicherheit“](https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Forschung/Projekte/Forschungsbericht_Piktogramme__3_.pdf)
+
+_"Der rechte Piktogramm-Rand sollte einen Abstand von 1,25 m vom Fahrbahnrand ohne Parkstände bzw. mindestens 1,00 m Abstand zzgl. 0,75 m Sicherheitstrennstreifen von Parkständen aufweisen. Bei den angegebenen Abständen ist berücksichtigt, dass Radfahrende tendenziell eher rechts neben den Piktogrammen fahren."_
+
+<img src="https://www.munichways.de/img/infra/Rad-Symbol-Fahrradpikogramm-Studie-Wuppertal-Dresden-2021.jpg" height="400">
+
+_Siehe Seite 204 im PDF (abgedruckte Seitenzahl 184)_
+
+## Beispiel Neubiberg
+[Neubiberg: Cramer-Klett-Straße](https://www.sueddeutsche.de/muenchen/landkreismuenchen/neubiberg-cramer-klett-strasse-fahrradstrasse-piktogramme-1.5770251)
+
+_"Nach einem Erlass des bayerischen Innenministeriums zur Novelle der Straßenverkehrsordnung werden Fahrrad-Piktogrammketten als zulässig angesehen, gerade bei schmaleren Straßen, wo nicht immer "baulich angelegte Radinfrastruktur" möglich sei."_
+
+## Beispiel Mainz
+
+<img src="https://www.munichways.de/img/infra/Rad-Symbol-Fahrradpikogramm-mit-Richtungspfeil_Mainz.jpg" height="400">
+
+
+## Beispiel Kapuzinerstraße - optisch gut integriert
 <img src="https://www.munichways.de/img/infra/Rad-Symbol-geradeaus-rechts-Kapuzinerstr-2021.jpg" height="400">
 
 _München, Kapuzinerstr_
@@ -13,7 +31,18 @@ siehe auch [Vom Fußverkehr getrennter Radweg](https://github.com/MunichWays/bik
 ## Weblinks
 
 _[RadlVorrang-Netz München](https://www.munichways.de/radlvorrangnetz/)_
+_[Forschungsbericht Bergische Universität und Wuppertal Technische Universität Dresden im Juni 2021]( https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Forschung/Projekte/Forschungsbericht_Piktogramme__3_.pdf)_
+_[Süddeutsche Zeitung: Neubiberg: Cramer-Klett-Straße](https://www.sueddeutsche.de/muenchen/landkreismuenchen/neubiberg-cramer-klett-strasse-fahrradstrasse-piktogramme-1.5770251)_
 
 ## Einzelnachweise
 
-###### _Abb.1: Fahrrad-Symbol und Richtungspfeile geradeaus rechts, München, Kapuzinerstr. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
+###### _Koppers, A., Ruf, S., Gerlach, J., Leven, T., & Hagemeister, C.
+(2021). Radfahren bei beengten Verhältnissen – Wirkung von Piktogrammen und Hinweisschildern
+auf Fahrverhalten und Verkehrssicherheit. [Abschlussbericht](https://www.svpt.uniwuppertal.de/de/home/forschung/projekte/radfahren-bei-beengten-verhaeltnissen.html)_
+
+###### _Abb. Fahrradpiktogramme , Image Credits: [Uni Wuppertal und Uni Dresden](https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Forschung/Projekte/Forschungsbericht_Piktogramme__3_.pdf), Lizenz: CC0 1.0 Universal_
+
+###### _Abb. Mainz, Image Credits: [Uni Wuppertal und Uni Dresden](https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Forschung/Projekte/Forschungsbericht_Piktogramme__3_.pdf), Lizenz: CC0 1.0 Universal_
+
+
+###### _Abb. Kapuziner Straße München: Fahrrad-Symbol und Richtungspfeile geradeaus rechts, Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
