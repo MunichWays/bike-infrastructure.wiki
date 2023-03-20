@@ -30,21 +30,16 @@ siehe auch [Vom Fußverkehr getrennter Radweg](https://github.com/MunichWays/bik
 
 ## Weblinks
 
-_[RadlVorrang-Netz München](https://www.munichways.de/radlvorrangnetz/)_
+-[RadlVorrang-Netz München](https://www.munichways.de/radlvorrangnetz/)
 
-_[Forschungsbericht Bergische Universität und Wuppertal Technische Universität Dresden im Juni 2021]( https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Forschung/Projekte/Forschungsbericht_Piktogramme__3_.pdf)_
+-[Forschungsbericht Bergische Universität und Wuppertal Technische Universität Dresden im Juni 2021]( https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Forschung/Projekte/Forschungsbericht_Piktogramme__3_.pdf)
 
-_[Süddeutsche Zeitung: Neubiberg: Cramer-Klett-Straße](https://www.sueddeutsche.de/muenchen/landkreismuenchen/neubiberg-cramer-klett-strasse-fahrradstrasse-piktogramme-1.5770251)_
+-[Süddeutsche Zeitung: Neubiberg: Cramer-Klett-Straße](https://www.sueddeutsche.de/muenchen/landkreismuenchen/neubiberg-cramer-klett-strasse-fahrradstrasse-piktogramme-1.5770251)
 
 ## Einzelnachweise
 
-###### _Koppers, A., Ruf, S., Gerlach, J., Leven, T., & Hagemeister, C.
-(2021). Radfahren bei beengten Verhältnissen – Wirkung von Piktogrammen und Hinweisschildern
-auf Fahrverhalten und Verkehrssicherheit. [Abschlussbericht](https://www.svpt.uniwuppertal.de/de/home/forschung/projekte/radfahren-bei-beengten-verhaeltnissen.html)_
+###### _Koppers, A., Ruf, S., Gerlach, J., Leven, T., & Hagemeister, C. (2021). Radfahren bei beengten Verhältnissen – Wirkung von Piktogrammen und Hinweisschildern auf Fahrverhalten und Verkehrssicherheit. [Abschlussbericht](https://www.svpt.uni-wuppertal.de/de/home/forschung/projekte/radfahren-bei-beengten-verhaeltnissen/)_
 
-###### _Abb. Fahrradpiktogramme , Image Credits: [Uni Wuppertal und Uni Dresden](https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Forschung/Projekte/Forschungsbericht_Piktogramme__3_.pdf), Lizenz: CC0 1.0 Universal_
-
-###### _Abb. Mainz, Image Credits: [Uni Wuppertal und Uni Dresden](https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Forschung/Projekte/Forschungsbericht_Piktogramme__3_.pdf), Lizenz: CC0 1.0 Universal_
-
+###### _Abb. Fahrradpiktogramme und Abb. Mainz, Image Credits: [Uni Wuppertal und Uni Dresden](https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Forschung/Projekte/Forschungsbericht_Piktogramme__3_.pdf), Lizenz: CC0 1.0 Universal_
 
 ###### _Abb. Kapuziner Straße München: Fahrrad-Symbol und Richtungspfeile geradeaus rechts, Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
