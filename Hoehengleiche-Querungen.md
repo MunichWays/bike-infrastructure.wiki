@@ -1,5 +1,6 @@
 # Höhengleiche Querungen für den Fußverkehr in Anwohnerstraßen
 In Verbindung mit Fahrbahnverengungen, sogenannte "Gehwegnasen" sind sie auch für den Radverkehr attraktiv, wenn sie mit ausreichend flacher Steigung und weichen Übergängen ausgeführt sind. Sie verhindern effektiv überhöhte Geschwindigkeiten und tragen zur Verkehrsberuhigung bei. 
+Wird auch <a href="https://de.wikipedia.org/wiki/Bremsschwelle" target="_blank">Bremsschwelle oder Kreissegmentschwelle genannt</a> und sollte in einer sanften Kurve ansteigen (Sinuskurve).
 
 Je nach Fahrbahnbreite kombinierbar als versetzte, einseitige Fahrbahnverengung. 
 
