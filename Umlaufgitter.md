@@ -33,6 +33,8 @@ _[Wikipedia Umlaufgitter#Mindestbreiten](https://de.wikipedia.org/wiki/Umlaufgit
 
 _[Barrierefreiheit im Radverkehr? Das Drängelgitter und seine Alternativen.](https://adfc-tk.de/2020/11/barrierefreiheit-im-radverkehr-das-draengelgitter-und-seine-alternativen/)_ 
 
+_[ADFC-Hessen Poller & Umlaufsperren](https://www.adfc-hessen.de/public_downloads/dokumente/ADFC-Hessen_2014_Poller_Umlaufsperren_www.pdf)_
+
 ## Einzelnachweise
 
 ###### _Abb.1: Radlfreundliche Umlaufgitter in München, Dachauer Straße BA10 Moosach. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
