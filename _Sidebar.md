@@ -17,7 +17,7 @@
 * [Fahrrad-Symbole und Richungspfeile](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrrad-Symbole)
 * [Eingefärbter Radweg](https://github.com/MunichWays/bike-infrastructure/wiki/Eingef%C3%A4rbter-Radweg)
 ## Zügiges Vorankommen – geringe Verlustzeiten – wenig Stopps
-* [Vorfahrt](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Vorfahrt)
+* [Vorfahrt Fuß- und Radverkehr](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Vorfahrt)
 * [Grüner Pfeil zum Rechtsabbiegen](https://github.com/MunichWays/bike-infrastructure/wiki/Gr%C3%BCner-Pfeil-zum-Rechtsabbiegen)
 * [grüne Welle](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gr%C3%BCne-Welle)
 * [Brücke für Fuß- und Fahrradverkehr](https://github.com/MunichWays/bike-infrastructure/wiki/Bruecke)
