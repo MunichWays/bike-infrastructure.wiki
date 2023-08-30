@@ -35,6 +35,6 @@ In der Verkehrsplanung ist meist der motorisierte Verkehr die unerwünschte Verk
 [MunichWays](https://www.munichways.de/infrastruktur-elemente)
 
 ***
-Baustein von [verkehrsberuhigte Straße](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
-
+## Baustein von [verkehrsberuhigte Straße](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
+***
 
