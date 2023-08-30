@@ -12,8 +12,25 @@ Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende 
 </p>
 
 **Modale Filter**
+Auch ohne eine Straße verwaltungstechnisch als "Fahrradstraße" umzuwidmen, können die hier beschrieben Maßnahmen ihre Wirkung entfalten. 
 
-<p> Baulich verkehrsberuhigte Fahrradstraßen werden durch modale Filter gestaltet. </p>
+Vielmehr gilt es, den Straßenraum so umzugestalten, dass der Vorrang für den Radverkehr deutlich wird, ein zügiges und angenehmes Vorankommen möglich ist und gleichzeitig typische Unfallgefahren wie Kreuzungssituationen oder das achtlose Öffnen von Fahrzeugtüren (Englisch: dooring) vermindert werden. Um dies zu erreichen, werden folgende Elemente kombiniert: 
+
+* deutliche Markierung der Fahrradstraße durch Bodenpiktogramme und flächige Markierungen mindestens an Konfliktpunkten sowie Sicherheitstrennstreifen zu Parkständen
+
+* Bevorrechtigung gegenüber einmündenden Straßen bei gleichzeitiger
+
+* Unterbindung des Kfz-Durchgangsverkehrs durch Kfz-Netzunterbrechungen mittels Diagonalsperren, modalen Filtern oder gegenläufigen Einbahnstraßen,
+breite Fahrgasse von zirka vier Metern, um Nebeneinanderfahren auch im Begegnungsfall zu ermöglichen, gegebenenfalls unter Wegfall von Parkständen.
+
+<p align="center">
+<img src="https://https://www.munichways.de/img/infra/verkehrsberuhigte-Straße-Markierungen-Radsymbole-agora.jpeg" height="400">
+
+###### _Abb.2: Fahrradstraße Kettenhofweg in Frankfurt am Main mit den wesentlichen Qualitätsmerkmalen, Quelle: Philipp Böhme via qimby.net._ 
+
+Quelle [Agora Verkehrswende](https://www.agora-verkehrswende.de/blog/so-lassen-sich-fahrradstrassen-schnell-realisieren/)
+
+<p> Baulich verkehrsberuhigte Straßen werden durch modale Filter gestaltet. </p>
 
 * <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dooring-Schutzstreifen">  **Dooring-Schutzstreifen**,</a>
 
