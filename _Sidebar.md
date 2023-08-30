@@ -4,6 +4,7 @@
 
 # 1. Sichere, breite und komfortable Radverkehrsanlagen
 * [geschützter Radfahrstreifen](https://github.com/MunichWays/bike-infrastructure/wiki/Gesch%C3%BCtzte-Radfahrstreifen)
+* [verkehrsberuhigte-Straße](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
 * [Dooring-Schutzstreifen](https://github.com/MunichWays/bike-infrastructure/wiki/Dooring-Schutzstreifen)
 * [Vom-Fußverkehr-getrennter-Radweg](https://github.com/MunichWays/bike-infrastructure/wiki/Vom-Fu%C3%9Fverkehr-getrennter-Radweg)
 * [Geschwindgkeitsreduzierung Tempo 30](https://github.com/MunichWays/bike-infrastructure/wiki/Geschwindgkeitsreduzierung-Tempo-30)
