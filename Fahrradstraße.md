@@ -1,4 +1,4 @@
-# Fahrradstraße oder Fahrradzone
+# Fahrradstraße oder Fahrradzone oder verkehrsberuhigte Straße
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/77650054-2c155200-6f6b-11ea-8af8-d529016bb7cf.jpg" height="400">
@@ -11,7 +11,7 @@ Fahrradstraßen sind dem Fahrradverkehr vorbehalten. Mit anderen Fahrzeugen dür
 Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende Verkehrsart ist oder dies alsbald zu erwarten ist. Weiterhin können nach den Richtlinien Fahrradstraßen nur dann eingesetzt werden, wenn die Belastung durch den motorisierten Verkehr bei bis zu 400 Kfz/h liegt.
 </p>
 
-## Modale Filter
+## verkehrsberuhigte Straße durch Modale Filter
 
 Auch ohne eine Straße verwaltungstechnisch als "Fahrradstraße" umzuwidmen, können die hier beschrieben Maßnahmen ihre Wirkung entfalten. 
 
