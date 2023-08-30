@@ -30,6 +30,8 @@ _Quelle [Agora Verkehrswende](https://www.agora-verkehrswende.de/blog/so-lassen-
 
 * <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Vorfahrt"> **Vorfahrt Fuß- und Radverkehr** </a>
 
+* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Diagonalsperre"> **Diagonalsperre** </a>
+
 * <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Schranke"> **Schranke** </a>
 
 * <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Fahrrad-Symbole"> **Fahrrad-Symbole und Richtungspfeile** </a>
