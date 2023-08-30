@@ -21,3 +21,6 @@ Höhenausgleich Nordradweg Willi-Gebhard-Ufer am Olympiapark, München.
 
 _Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
 
+***
+Baustein von [verkehrsberuhigte Straße](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
+
