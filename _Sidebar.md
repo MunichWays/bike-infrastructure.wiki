@@ -26,7 +26,7 @@
 * [Dooring-Schutzstreifen](https://github.com/MunichWays/bike-infrastructure/wiki/Dooring-Schutzstreifen)
 * [Höhengleiche-Querungen mit Fahrbahnverengung](https://github.com/MunichWays/bike-infrastructure/wiki/Hoehengleiche-Querungen)
 * [ebener Radweg (wurzelfrei und ohne Bordsteinkanten)](https://github.com/MunichWays/bike-infrastructure/wiki/ebener-Radweg)
-* [Dreiviertelinsel](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Dreiviertelinsel)
+* [Fahrbahnverengung / Dreiviertelinsel](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Dreiviertelinsel)
 * [Schranke](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Schranke)
 
 # 3. Sichere, komfortable und stressfreie Kreuzungen und Einmündungen
