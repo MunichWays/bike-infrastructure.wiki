@@ -43,3 +43,6 @@ siehe auch [Vom Fußverkehr getrennter Radweg](https://github.com/MunichWays/bik
 ###### _Abb. Fahrradpiktogramme und Abb. Mainz, Image Credits: [Uni Wuppertal und Uni Dresden](https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Forschung/Projekte/Forschungsbericht_Piktogramme__3_.pdf), Lizenz: CC0 1.0 Universal_
 
 ###### _Abb. Kapuziner Straße München: Fahrrad-Symbol und Richtungspfeile geradeaus rechts, Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
+
+***
+Baustein von [verkehrsberuhigte Straße](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
