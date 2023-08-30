@@ -1,4 +1,4 @@
-**Fahrradstraße oder Fahrradzone**
+#Fahrradstraße oder Fahrradzone
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/77650054-2c155200-6f6b-11ea-8af8-d529016bb7cf.jpg" height="400">
@@ -11,7 +11,8 @@ Fahrradstraßen sind dem Fahrradverkehr vorbehalten. Mit anderen Fahrzeugen dür
 Fahrradstraßen kommen dann in Betracht, wenn der Radverkehr die vorherrschende Verkehrsart ist oder dies alsbald zu erwarten ist. Weiterhin können nach den Richtlinien Fahrradstraßen nur dann eingesetzt werden, wenn die Belastung durch den motorisierten Verkehr bei bis zu 400 Kfz/h liegt.
 </p>
 
-**Modale Filter**
+##Modale Filter
+
 Auch ohne eine Straße verwaltungstechnisch als "Fahrradstraße" umzuwidmen, können die hier beschrieben Maßnahmen ihre Wirkung entfalten. 
 
 Vielmehr gilt es, den Straßenraum so umzugestalten, dass der Vorrang für den Radverkehr deutlich wird, ein zügiges und angenehmes Vorankommen möglich ist und gleichzeitig typische Unfallgefahren wie Kreuzungssituationen oder das achtlose Öffnen von Fahrzeugtüren (Englisch: dooring) vermindert werden. Um dies zu erreichen, werden folgende Elemente kombiniert: 
@@ -24,11 +25,11 @@ Vielmehr gilt es, den Straßenraum so umzugestalten, dass der Vorrang für den R
 breite Fahrgasse von zirka vier Metern, um Nebeneinanderfahren auch im Begegnungsfall zu ermöglichen, gegebenenfalls unter Wegfall von Parkständen.
 
 <p align="center">
-<img src="https://https://www.munichways.de/img/infra/verkehrsberuhigte-Straße-Markierungen-Radsymbole-agora.jpeg" height="400">
+<img src="https://www.munichways.de/img/infra/verkehrsberuhigte-Straße-Markierungen-Radsymbole-agora.jpeg" height="400">
 
 ###### _Abb.2: Fahrradstraße Kettenhofweg in Frankfurt am Main mit den wesentlichen Qualitätsmerkmalen, Quelle: Philipp Böhme via qimby.net._ 
 
-Quelle [Agora Verkehrswende](https://www.agora-verkehrswende.de/blog/so-lassen-sich-fahrradstrassen-schnell-realisieren/)
+_Quelle [Agora Verkehrswende](https://www.agora-verkehrswende.de/blog/so-lassen-sich-fahrradstrassen-schnell-realisieren/)_
 
 <p> Baulich verkehrsberuhigte Straßen werden durch modale Filter gestaltet. </p>
 
@@ -70,7 +71,7 @@ Dreiviertelinsel in der Pressburger-Straße in München.
 <img src="https://www.munichways.de/img/infra/Dooring-Zone-abmarkiert_Mapillary_Schloßstraße_Friedrichshafen.jpg" height="400"></a>
 </p>
 
-**Fahrradzone:**
+##Fahrradzone
 
 
 <p align="center">
