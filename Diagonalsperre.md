@@ -11,6 +11,10 @@ Die Fahrbahnen sind durch Einfassungen, wie etwa [Hochborde](https://de.wikipedi
 <img src="https://www.munichways.de/img/infra/Diagonalsperre_REM_Holger.jpg" height="400">
 </p>
 
-###### _Abb.1: Diagonalsperee. Image Credits: [Radentscheid München](https://www.radentscheidmuenchen.de), Lizenz: CC0 1.0 Universal_
+###### _Abb.1: Diagonalsperre. Image Credits: [Radentscheid München](https://www.radentscheidmuenchen.de), Lizenz: CC0 1.0 Universal_
+
+***
+## Baustein von [verkehrsberuhigte Straße](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
+***
 
 
