@@ -24,7 +24,7 @@ _Quelle [Agora Verkehrswende](https://www.agora-verkehrswende.de/blog/so-lassen-
 
 * <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Einm%C3%BCndungen-mit-freier-Sicht">  **Einmündungen mit freier Sicht**
 
-* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dreiviertelinsel"> **Fahrbahnverengungen** </a> mit Blumenkästen oder **Dreiviertelinseln**.
+* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dreiviertelinsel"> **Fahrbahnverengungen** mit Blumenkästen oder **Dreiviertelinseln**</a> 
 
 * <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Hoehengleiche-Querungen"> **Höhengleiche-Querungen** </a>
 
