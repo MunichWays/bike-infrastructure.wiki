@@ -27,6 +27,7 @@
 * [Höhengleiche-Querungen mit Fahrbahnverengung](https://github.com/MunichWays/bike-infrastructure/wiki/Hoehengleiche-Querungen)
 * [ebener Radweg (wurzelfrei und ohne Bordsteinkanten)](https://github.com/MunichWays/bike-infrastructure/wiki/ebener-Radweg)
 * [Fahrbahnverengung / Dreiviertelinsel](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Dreiviertelinsel)
+* [Diagonalsperre](https://github.com/MunichWays/bike-infrastructure/wiki/Diagonalsperre)
 * [Schranke](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Schranke)
 
 # 3. Sichere, komfortable und stressfreie Kreuzungen und Einmündungen
