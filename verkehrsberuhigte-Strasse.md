@@ -28,6 +28,13 @@ _Quelle [Agora Verkehrswende](https://www.agora-verkehrswende.de/blog/so-lassen-
 
 * <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Hoehengleiche-Querungen"> **Höhengleiche-Querungen** </a>
 
+* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Vorfahrt"> **Vorfahrt Fuß- und Radverkehr** </a>
+
+* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Schranke"> **Schranke** </a>
+
+* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Fahrrad-Symbole"> **Fahrrad-Symbole und Richtungspfeile** </a>
+
+
 <p align="center">
 <a href="https://www.mapillary.com/app/?pKey=491843585496287" target="_blank"><img src="https://www.munichways.de/img/infra/Fahrradfreundliche-Bremsschwellen-Blutenburgstr.jpg" height="400"></a>
 <br>
