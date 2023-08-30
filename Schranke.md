@@ -9,3 +9,6 @@ Beispiele in München sind Lothstraße, wo der der Busfahrer die Schranke selbst
 
 ###### _Abb.1: Lothstraße, München. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
 ###### _Abb.2: Nußbaumstraße, München. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
+
+***
+Baustein von [verkehrsberuhigte Straße](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
