@@ -30,4 +30,5 @@ Stopps sind für Radfahrende ein fundamentaler Unterschied im Vergleich zu 4-rä
 ###### _Abb.2/3: Vorfahrt Nederlinger Straße und Radler*innen lieben möglichst wenig Stopps Sticker. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: Creative Commons CC0 1.0 Universell-Lizenz_ 
 
 ***
-Baustein von [verkehrsberuhigte Straße](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
+## Baustein von [verkehrsberuhigte Straße](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
+***
