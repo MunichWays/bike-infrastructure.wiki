@@ -24,4 +24,5 @@ werden. Dieser schützt Radfahrende vor sich öffnenden Autotüren.
 
 
 ***
-Baustein von [verkehrsberuhigte Straße](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
+## Baustein von [verkehrsberuhigte Straße](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
+***
