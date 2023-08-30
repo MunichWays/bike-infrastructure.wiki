@@ -22,6 +22,7 @@
 * [grüne Welle](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/gr%C3%BCne-Welle)
 * [Brücke für Fuß- und Fahrradverkehr](https://github.com/MunichWays/bike-infrastructure/wiki/Bruecke)
 ## Attraktivität und Sicherheit
+* [verkehrsberuhigte-Straße](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
 * [Dooring-Schutzstreifen](https://github.com/MunichWays/bike-infrastructure/wiki/Dooring-Schutzstreifen)
 * [Höhengleiche-Querungen mit Fahrbahnverengung](https://github.com/MunichWays/bike-infrastructure/wiki/Hoehengleiche-Querungen)
 * [ebener Radweg (wurzelfrei und ohne Bordsteinkanten)](https://github.com/MunichWays/bike-infrastructure/wiki/ebener-Radweg)
@@ -42,6 +43,7 @@
 * [Fahrradgarage](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradgarage)
 
 **5. Eine Flächeneffiziente und sozial gerechte Aufteilung des öffentlichen Raums**
+* [verkehrsberuhigte-Straße](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
 * [Fahrradstraße](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradstra%C3%9Fe)
 * [Öffnung einer Einbahnstraße für Fahrräder](https://github.com/MunichWays/bike-infrastructure/wiki/%C3%96ffnung-einer-Einbahnstra%C3%9Fe-f%C3%BCr-Fahrradfahrer)
 * [Begegnungszone (Shared Space)](https://github.com/MunichWays/bike-infrastructure/wiki/Begegnungszone)
