@@ -26,7 +26,7 @@ _Quelle [Agora Verkehrswende](https://www.agora-verkehrswende.de/blog/so-lassen-
 
 * <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Dreiviertelinsel"> **Fahrbahnverengungen** </a> mit Blumenkästen oder Dreiviertelinseln.
 
-* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradfreundliche-Bremsschwellen"> **Fahrradfreundliche-Bremsschwellen** </a>
+* <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Hoehengleiche-Querungen"> **Höhengleiche-Querungen** </a>
 
 <p align="center">
 <a href="https://www.mapillary.com/app/?pKey=491843585496287" target="_blank"><img src="https://www.munichways.de/img/infra/Fahrradfreundliche-Bremsschwellen-Blutenburgstr.jpg" height="400"></a>
