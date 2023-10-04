@@ -1,7 +1,9 @@
 # Dooring-Schutzstreifen
 
-Befinden sich Parkstreifen neben der Fahrbahn, soll ein Sicherheitstrennstreifen mit mindestens 50 cm, besser jedoch mit 75 cm, Abstand angelegt. Ideal mit Quersteifen als klare Kennzeichnung, dass diese Fläche nicht vom Radverkehr befahren werden soll und nicht vom Autoverkehr beparkt werden soll.
-werden. Dieser schützt Radfahrende vor sich öffnenden Autotüren.
+Befinden sich Parkstreifen neben der Fahrbahn, soll ein Sicherheitstrennstreifen mit mindestens 50 cm, besser jedoch mit 75 cm, Abstand angelegt. Dieser schützt Radfahrende vor sich öffnenden Autotüren.
+
+Ideal mit Quersteifen als klare Kennzeichnung, dass diese Fläche nicht vom Radverkehr befahren werden soll und nicht vom Autoverkehr beparkt werden soll.
+werden.
 
 **Orientierung und Sicherheit durch Markierungen**
 - Dooring Zonen abmarkieren gibt Orientierung und Sicherheit
