@@ -2,6 +2,13 @@
 
 Schilder für die Richtung und Entfernung sind gut und wichtig - gut wahrnehmbare Markierungen auf der Fahrbahn sind besser. Der Verlauf des [RadlVorrang-Netzes](https://www.munichways.de/radlvorrangnetz/) muss für Radler*innen gut erkennbar sein. Besonders an Kreuzungen und auf Nebenstrecken müssen die RadlVorrang-Strecken durch Fahrbahnmarkierungen deutlich sichtbar sein.
 
+## München
+Markierung einer **Piktogrammkette**
+Oktober 2023: "Bei den sogenannten Piktogrammketten Fahrrad handelt es sich um eine relativ neue Maßnahme, deren einheitliche Umsetzung innerhalb des Stadtgebietes kürzlich im Mobilitätsreferat festgelegt wurde. Nach einer ersten Prüfung eignen sich die Sachsenkamstraße und die Friedrich-Hebbel-Straße für die Markierung von Piktogrammketten."
+
+[Rathaus Umschau 203 / 2023](https://ru.muenchen.de/2023/203/Sicher-komfortabel-und-vernetzt-radeln-in-Muenchen-4-Radnetzluecke-zwischen-Partnachplatz-und-Heckenstallerstrasse-schliessen-109761)
+ 
+## Forschungsbericht 
 Forschungsbericht Bergische Universität Wuppertal und Technische Universität Dresden im Juni 2021: [„Radfahren bei beengten Verhältnissen – Wirkung von Piktogrammen und Hinweisschildern auf Fahrverhalten und Verkehrssicherheit“](https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Forschung/Projekte/Forschungsbericht_Piktogramme__3_.pdf)
 
 _"Der rechte Piktogramm-Rand sollte einen Abstand von 1,25 m vom Fahrbahnrand ohne Parkstände bzw. mindestens 1,00 m Abstand zzgl. 0,75 m Sicherheitstrennstreifen von Parkständen aufweisen. Bei den angegebenen Abständen ist berücksichtigt, dass Radfahrende tendenziell eher rechts neben den Piktogrammen fahren."_
