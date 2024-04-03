@@ -11,9 +11,12 @@ Oktober 2023: "Bei den sogenannten Piktogrammketten Fahrrad handelt es sich um e
 ## Forschungsbericht 
 Forschungsbericht Bergische Universität Wuppertal und Technische Universität Dresden im Juni 2021: [„Radfahren bei beengten Verhältnissen – Wirkung von Piktogrammen und Hinweisschildern auf Fahrverhalten und Verkehrssicherheit“](https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Forschung/Projekte/Forschungsbericht_Piktogramme__3_.pdf)
 
-_"Der rechte Piktogramm-Rand sollte einen Abstand von 1,25 m vom Fahrbahnrand ohne Parkstände bzw. mindestens 1,00 m Abstand zzgl. 0,75 m Sicherheitstrennstreifen von Parkständen aufweisen. Bei den angegebenen Abständen ist berücksichtigt, dass Radfahrende tendenziell eher rechts neben den Piktogrammen fahren."_
-
 <img src="https://www.munichways.de/img/infra/Rad-Symbol-Fahrradpikogramm-Studie-Wuppertal-Dresden-2021.jpg" height="400">
+
+Maße der **Piktogrammkette**:
+* **Größe** der Fahrradsymbole ca. **1,00 m x 1,30 m**
+* _"Im Hinblick auf den **Abstand der Piktogramme** zueinander wird ein Wert zwischen **25 und 50 m** empfohlen."_
+* _"Der **rechte Piktogramm-Rand** sollte einen Abstand von **1,25 m vom Fahrbahnrand** ohne Parkstände bzw. mindestens 1,00 m Abstand zzgl. 0,75 m Sicherheitstrennstreifen von Parkständen aufweisen. Bei den angegebenen Abständen ist berücksichtigt, dass Radfahrende tendenziell eher rechts neben den Piktogrammen fahren."_
 
 _Siehe Seite 204 im PDF (abgedruckte Seitenzahl 184)_
 
