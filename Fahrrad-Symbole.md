@@ -6,7 +6,7 @@ Schilder für die Richtung und Entfernung sind gut und wichtig - gut wahrnehmbar
 Markierung einer **Piktogrammkette**
 Oktober 2023: "Bei den sogenannten Piktogrammketten Fahrrad handelt es sich um eine relativ neue Maßnahme, deren einheitliche Umsetzung innerhalb des Stadtgebietes kürzlich im Mobilitätsreferat festgelegt wurde. Nach einer ersten Prüfung eignen sich die Sachsenkamstraße und die Friedrich-Hebbel-Straße für die Markierung von Piktogrammketten."
 
-[Rathaus Umschau 203 / 2023](https://ru.muenchen.de/2023/203/Sicher-komfortabel-und-vernetzt-radeln-in-Muenchen-4-Radnetzluecke-zwischen-Partnachplatz-und-Heckenstallerstrasse-schliessen-109761)
+[Rathaus Umschau 24.10.2023](https://ru.muenchen.de/2023/203/Sicher-komfortabel-und-vernetzt-radeln-in-Muenchen-4-Radnetzluecke-zwischen-Partnachplatz-und-Heckenstallerstrasse-schliessen-109761)
  
 ## Forschungsbericht 
 Forschungsbericht Bergische Universität Wuppertal und Technische Universität Dresden im Juni 2021: [„Radfahren bei beengten Verhältnissen – Wirkung von Piktogrammen und Hinweisschildern auf Fahrverhalten und Verkehrssicherheit“](https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Forschung/Projekte/Forschungsbericht_Piktogramme__3_.pdf)
