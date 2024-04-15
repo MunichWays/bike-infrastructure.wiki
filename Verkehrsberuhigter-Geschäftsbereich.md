@@ -1,4 +1,15 @@
-# Begegnungszone
+# Verkehrsberuhigter Geschäftsbereich
+
+"Ein verkehrsberuhigter Geschäftsbereich ist in Deutschland – in Anlehnung an die Festlegungen der Tempo-30-Zone - ... eine Tempozone mit einer Höchstgeschwindigkeit von weniger als 30 km/h. Er wird in „zentralen städtischen Bereichen mit hohem Fußgängeraufkommen und überwiegender Aufenthaltsfunktion“ empfohlen und findet überwiegend als Tempo-20-Zone Anwendung."
+ 
+[Wikipedia Verkehrsberuhigter Geschäftsbereich](https://de.m.wikipedia.org/wiki/Verkehrsberuhigter_Gesch%C3%A4ftsbereich)
+
+<p align="center">
+<img src="https://www.munichways.de/img/infra/Tempo_20-Zone_in_verkehrsberuhigten_Geschäftsbereichen.png" height="300">
+</p>
+
+
+# Begegnungszone (schweiz)
 
 Gemeinsame Nutzung, auch Shared Space genannt
 
