@@ -66,3 +66,5 @@ Dreiviertelinsel in der Pressburger-Straße in München.
 <a href="https://www.mapillary.com/app/?pKey=548532822927104" target="_blank">
 <img src="https://www.munichways.de/img/infra/Dooring-Zone-abmarkiert_Mapillary_Schloßstraße_Friedrichshafen.jpg" height="400"></a>
 </p>
+
+Alternativ zu Umwidmung von Staraßen als "Fahrradstraße" gibt es in Deutschland auch Tempo 20 Zonen als sogenannten ["Verkehrsberuhigter-Geschäftsbereich"](https://github.com/MunichWays/bike-infrastructure/wiki/Verkehrsberuhigter-Gesch%C3%A4ftsbereich) 
