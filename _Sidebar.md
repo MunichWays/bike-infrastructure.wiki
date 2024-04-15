@@ -47,4 +47,4 @@
 * [verkehrsberuhigte-Straße](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
 * [Fahrradstraße](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradstra%C3%9Fe)
 * [Öffnung einer Einbahnstraße für Fahrräder](https://github.com/MunichWays/bike-infrastructure/wiki/%C3%96ffnung-einer-Einbahnstra%C3%9Fe-f%C3%BCr-Fahrradfahrer)
-* [Begegnungszone (Shared Space)](https://github.com/MunichWays/bike-infrastructure/wiki/Begegnungszone)
+* [Begegnungszone (Shared Space)](https://github.com/MunichWays/bike-infrastructure/wiki/Verkehrsberuhigter-Geschäftsbereich)
