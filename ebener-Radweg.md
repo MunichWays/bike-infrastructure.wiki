@@ -7,8 +7,7 @@
 Wassergebundene Decken unterscheiden sich hinsichtlich ihrer Wasserdurchlässigkeit nicht wesentlich von Asphaltdecken.  
 Bei den vergleichsweise immer noch geringen Breiten der Radwege wirkt sich dies kaum negativ auf den Eintrag von Regenwasser in die Umwelt aus.  
 Zudem verdichten sich wassergebundene Splittbeläge über die Zeit zunehmend, wodurch sie auf das Wurzelwerk darunter drücken können.  
-In offenen Bereichen kann bzw. sollte durch helle Farbbeimischungen die Aufheizung der Oberfläche reduziert werden,  
-da diese hauptsächlich von der Helligkeit des Belags abhängt.
+In offenen Bereichen kann bzw. sollte durch helle Farbbeimischungen die Aufheizung der Oberfläche reduziert werden, da diese hauptsächlich von der Helligkeit des Belags abhängt.
 
 ---
 
