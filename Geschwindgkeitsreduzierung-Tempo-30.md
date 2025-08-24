@@ -6,7 +6,8 @@ Bei mehr Tempo 30 erhöht sich das Sicherheitsgefühl: das macht es für mehr Me
 <br><br>
 Literaturempfehlungen:
 
-[Das wissen wir über Tempolimits](https://www.quarks.de/technik/mobilitaet/faq-tempolimits/)
+- [Quarks: Das wissen wir über Tempolimits](https://www.quarks.de/technik/mobilitaet/faq-tempolimits/)
+- https://www.tempolimit-jetzt.at/studien/
 
 ###### _Abb.1: Geschwindigkeitsreduzierung Tempo 30, Maistraße, München. Image Credits: [MunichWays](https://www.munichways.de/infrastruktur-elemente), Lizenz: CC0 1.0 Universal_
 
