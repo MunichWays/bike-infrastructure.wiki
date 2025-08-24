@@ -8,6 +8,7 @@
 * [Dooring-Schutzstreifen](https://github.com/MunichWays/bike-infrastructure/wiki/Dooring-Schutzstreifen)
 * [Vom-Fußverkehr-getrennter-Radweg](https://github.com/MunichWays/bike-infrastructure/wiki/Vom-Fu%C3%9Fverkehr-getrennter-Radweg)
 * [Geschwindgkeitsreduzierung Tempo 30](https://github.com/MunichWays/bike-infrastructure/wiki/Geschwindgkeitsreduzierung-Tempo-30)
+* [Tempo 20](https://github.com/MunichWays/bike-infrastructure/wiki/Tempo-20)
 * [breiter Radweg](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/breiter-Radweg)
 * [Abstützhilfen](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Abst%C3%BCtzhilfen) 
 * [Beleuchtung](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Beleuchtung)
