@@ -17,7 +17,7 @@ Alle Vorteile von Tempo 30 gelten in noch stärkerem Maße für Tempo 20:
 - **Lebensqualität**: Verkehrsberuhigte Straßen tragen zu einem angenehmeren, sichereren und gesünderen Umfeld bei.
 
 ### Beispiele
-- Karte aller Tempo 20 Stellen in München: https://overpass-turbo.eu/s/2arv
+- Karte aller Tempo 20 Stellen in München: https://www.munichways.de/karte-tempo20/
 
 ### Weiterführende Links
 
