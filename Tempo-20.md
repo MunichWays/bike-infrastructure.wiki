@@ -21,7 +21,7 @@ Alle Vorteile von Tempo 30 gelten in noch stärkerem Maße für Tempo 20:
 
 ### Weiterführende Links
 
-- [MunichWays Wiki Abfrage Overpassturbo Tempo 20](https://github.com/MunichWays/OSM/wiki/Overpass-turbo#tempo-20)
+- [MunichWays Wiki Abfrage Overpassturbo Tempo 20](https://github.com/MunichWays/OSM/wiki/Overpass-turbo#Tempo-10, Tempo-20)
 - [Tempolimit Jetzt – Studienübersicht](https://www.tempolimit-jetzt.at/studien/)
 - [Wikipedia: Verkehrsberuhigter Geschäftsbereich](https://de.wikipedia.org/wiki/Verkehrsberuhigter_Gesch%C3%A4ftsbereich)
 - [Quarks: FAQ Tempolimits](https://www.quarks.de/technik/mobilitaet/faq-tempolimits/)
