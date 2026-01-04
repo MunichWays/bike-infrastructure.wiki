@@ -56,6 +56,7 @@ Solche Schaltungen führen regelmäßig dazu, dass Menschen bei Rot queren – *
 
 Weiterführend:
 - https://radkolumne.de/bettelampe
+- Karte Problemstellen in München: [Karte gleichberechtigte Ampelschaltung](https://www.munichways.de/karte-gleichberechtigte-ampelschaltung)
 
 ---
 
