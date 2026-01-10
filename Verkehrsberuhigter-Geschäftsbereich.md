@@ -4,6 +4,8 @@
  
 [Wikipedia Verkehrsberuhigter Geschäftsbereich](https://de.m.wikipedia.org/wiki/Verkehrsberuhigter_Gesch%C3%A4ftsbereich)
 
+[Beispiel Amalienstraße in München (Abendzeitung 05. Januar 2026)](https://www.abendzeitung-muenchen.de/muenchen/augustenstrasse-in-der-muenchner-maxvorstadt-jetzt-startet-der-laut-kritisierte-umbau-art-1103375)
+
 <p align="center">
 <img src="https://www.munichways.de/img/infra/Tempo_20-Zone_in_verkehrsberuhigten_Geschäftsbereichen.png" height="300">
 </p>
