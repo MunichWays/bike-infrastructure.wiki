@@ -36,6 +36,10 @@ _Quelle [Agora Verkehrswende](https://www.agora-verkehrswende.de/blog/so-lassen-
 
 * <a href="https://github.com/MunichWays/bike-infrastructure/wiki/Fahrrad-Symbole"> **Fahrrad-Symbole und Richtungspfeile** </a>
 
+* [Flexible Poller (auch Kickback-Poller) ](https://de.wikipedia.org/wiki/Poller)
+
+* [Bremsschwelle / Berliner Kissen](https://de.wikipedia.org/wiki/Bremsschwelle)
+
 
 <p align="center">
 <a href="https://www.mapillary.com/app/?pKey=491843585496287" target="_blank"><img src="https://www.munichways.de/img/infra/Fahrradfreundliche-Bremsschwellen-Blutenburgstr.jpg" height="400"></a>
