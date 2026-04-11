@@ -26,6 +26,7 @@
 * [verkehrsberuhigte-Straße](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
 * [Dooring-Schutzstreifen](https://github.com/MunichWays/bike-infrastructure/wiki/Dooring-Schutzstreifen)
 * [Höhengleiche-Querungen mit Fahrbahnverengung](https://github.com/MunichWays/bike-infrastructure/wiki/Hoehengleiche-Querungen)
+* [Fahrradfreundliche-Bremsschwellen](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradfreundliche-Bremsschwellen)
 * [ebener Radweg (wurzelfrei und ohne Bordsteinkanten)](https://github.com/MunichWays/bike-infrastructure/wiki/ebener-Radweg)
 * [Fahrbahnverengung / Dreiviertelinsel](https://github.com/gari01234/Fahrradinfrastruktur-Elemente/wiki/Dreiviertelinsel)
 * [Diagonalsperre](https://github.com/MunichWays/bike-infrastructure/wiki/Diagonalsperre)
