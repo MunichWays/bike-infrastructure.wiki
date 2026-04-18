@@ -38,7 +38,7 @@ _Quelle [Agora Verkehrswende](https://www.agora-verkehrswende.de/blog/so-lassen-
 
 * [Flexible Poller (auch Kickback-Poller) ](https://de.wikipedia.org/wiki/Poller)
 
-* [Bremsschwelle / Berliner Kissen](https://de.wikipedia.org/wiki/Bremsschwelle)
+* [Fahrradfreundliche-Bremsschwellen](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradfreundliche-Bremsschwellen)
 
 
 <p align="center">
