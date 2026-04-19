@@ -4,7 +4,7 @@ Die Ausgestaltung soll so erfolgen, dass auch Lastenräder oder Einsatzfahrzeuge
 Wiki Bremsschwelle: "Die seinerzeit in Berlin erprobten Berliner Kissen („Coussins berlinois“) sind insbesondere in Frankreich beliebt. Damit werden kleinere Bremsschwellen bezeichnet, die von LKW und Radfahrern über- bzw. umfahren werden können."
 
 <p  align="center"> 
-<img src="https://www.munichways.de/img/infra/Fahrradfreundliche-Bremsschwellen-Berliner-Kissen.jpg" height="400">
+<img src="https://www.munichways.de/img/infra/Fahrradfreundliche-Bremsschwellen-Berliner-Kissen.jpg" height="300">
 <br>
 _Die verkehrsberuhigte Lehrter Straße © Bezirksamt Mitte von Berlin mit Fahrrad-Abstellplätzen_
 </a></p>
