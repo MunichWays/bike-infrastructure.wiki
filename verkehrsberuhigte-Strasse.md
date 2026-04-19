@@ -12,7 +12,7 @@ Vielmehr gilt es, den Straßenraum so umzugestalten, dass der Vorrang für den R
 breite Fahrgasse von zirka vier Metern, um Nebeneinanderfahren auch im Begegnungsfall zu ermöglichen, gegebenenfalls unter Wegfall von Parkständen.
 
 <p align="center">
-<img src="https://www.munichways.de/img/infra/verkehrsberuhigte-Straße-Markierungen-Radsymbole-agora.jpeg" height="400">
+<img src="https://www.munichways.de/img/infra/verkehrsberuhigte-Straße-Markierungen-Radsymbole-agora.jpeg" height="300">
 
 ###### _Abb.2: Fahrradstraße Kettenhofweg in Frankfurt am Main mit den wesentlichen Qualitätsmerkmalen, Quelle: Philipp Böhme via qimby.net._ 
 
@@ -42,14 +42,14 @@ _Quelle [Agora Verkehrswende](https://www.agora-verkehrswende.de/blog/so-lassen-
 
 
 <p align="center">
-<a href="https://www.mapillary.com/app/?pKey=491843585496287" target="_blank"><img src="https://www.munichways.de/img/infra/Fahrradfreundliche-Bremsschwellen-Blutenburgstr.jpg" height="400"></a>
+<a href="https://www.mapillary.com/app/?pKey=491843585496287" target="_blank"><img src="https://www.munichways.de/img/infra/Fahrradfreundliche-Bremsschwellen-Blutenburgstr.jpg" height="200"></a>
 <br>
 Fahrradfreundliche niedrige Bremsschwelle mit weichen Übergängen und Fahrbahnverengung durch Bäume in der <a href="https://www.mapillary.com/app/?pKey=491843585496287" target="_blank">Blutenburgstraße </a> in München.
 </p>
 
 <br>
 <p align="center">
-<img src="https://www.munichways.de/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="400">
+<img src="https://www.munichways.de/wp-content/uploads/2020/08/Dreiviertelinsel_Pressburger-Strasse.jpg" height="300">
 <br>
 Dreiviertelinsel in der Pressburger-Straße in München. 
 <p>
@@ -68,7 +68,7 @@ Dreiviertelinsel in der Pressburger-Straße in München.
 
 <p align="center">
 <a href="https://www.mapillary.com/app/?pKey=548532822927104" target="_blank">
-<img src="https://www.munichways.de/img/infra/Dooring-Zone-abmarkiert_Mapillary_Schloßstraße_Friedrichshafen.jpg" height="400"></a>
+<img src="https://www.munichways.de/img/infra/Dooring-Zone-abmarkiert_Mapillary_Schloßstraße_Friedrichshafen.jpg" height="300"></a>
 </p>
 
 Alternativ zu Umwidmung von Staraßen als "Fahrradstraße" gibt es in Deutschland auch Tempo 20 Zonen als sogenannten ["Verkehrsberuhigter-Geschäftsbereich"](https://github.com/MunichWays/bike-infrastructure/wiki/Verkehrsberuhigter-Gesch%C3%A4ftsbereich) 
