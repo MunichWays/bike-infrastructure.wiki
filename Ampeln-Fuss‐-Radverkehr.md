@@ -59,6 +59,17 @@ Weiterführend:
 - Karte Problemstellen in München: [Karte gleichberechtigte Ampelschaltung](https://www.munichways.de/karte-gleichberechtigte-ampelschaltung)
 
 ---
+### Kostenersparnis
+Der Betrieb einer einzelnen Ampelanlage verursacht über 10 Jahre typischerweise rund 20.000 bis 40.000 Euro, sodass die Überprüfung und Optimierung bestehender Anlagen auch wirtschaftlich sinnvoll sein kann.
+---
+### Rundumgrün 
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/67/AFTG_%28Alle_Fietsers_Tegelijk_Groen%29.png" height="100">
+
+Gleichzeitiges Grün für den Fußverkehr in alle Richtungen ermöglicht konfliktfreies und auch diagonales Queren und erhöht Sicherheit sowie Komfort deutlich. Einsatzbereiche sind stark frequentierte Innenstadtkreuzungen, Bereiche mit hohem Fußverkehrsanteil, Knotenpunkte mit vielen Abbiegekonflikten oder im Umfeld von ÖPNV-Haltestellen.
+
+**Beispiel München Landwehrstraße / Goethestraße**: Erste Rundumgrün-Ampel in München (seit 2024), gleichzeitige Freigabe für den Fußverkehr in alle Richtungen, diagonales Queren möglich.
+
+_[Wikipedia Rundumgrün ](https://de.wikipedia.org/wiki/Rundum-Gr%C3%BCn)_
 
 ### Positive Beispiele aus anderen Ländern
 
