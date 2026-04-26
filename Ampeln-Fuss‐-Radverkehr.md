@@ -59,9 +59,12 @@ Weiterführend:
 - Karte Problemstellen in München: [Karte gleichberechtigte Ampelschaltung](https://www.munichways.de/karte-gleichberechtigte-ampelschaltung)
 
 ---
+
 ### Kostenersparnis
 Der Betrieb einer einzelnen Ampelanlage verursacht über 10 Jahre typischerweise rund 20.000 bis 40.000 Euro, sodass die Überprüfung und Optimierung bestehender Anlagen auch wirtschaftlich sinnvoll sein kann.
+
 ---
+
 ### Rundumgrün 
 <img src="https://upload.wikimedia.org/wikipedia/commons/6/67/AFTG_%28Alle_Fietsers_Tegelijk_Groen%29.png" height="100">
 
