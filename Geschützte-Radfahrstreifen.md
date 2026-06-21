@@ -47,7 +47,7 @@ Abfrage aller Wege mit erfasster physischer Trennung des Radverkehrs im aktuelle
 [out:json][timeout:25];
 // Geschützte Radfahrstreifen (Protected Bike Lanes)
 (
-  way[~"^cycleway(:left|:right|:both)?:separation(:left|:right|:both)?$"
+  way[~"^cycleway(:left|:right|:both)?:separation(:left|:both)?$"
       ~"(kerb|bollard|vertical_panel|planter|parking_lane|buffer|island|grass_verge|guard_rail)"]
       ({{bbox}});
 );
