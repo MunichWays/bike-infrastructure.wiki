@@ -1,5 +1,5 @@
 # Höhengleiche Querungen an Einmündungen von Anwohnerstraßen
-An Einmündungen von Anwohnerstraßen in Hauptverkehrsstraßen sollten Gehweg und Radweg ohne Niveauänderung und ohne Materialwechsel durchgehend geführt werden. Der Fuß- und Radverkehr auf der Hauptstraße behält dadurch seinen Vorrang auch gestalterisch bei.
+An Einmündungen von Anwohnerstraßen in Hauptverkehrsstraßen sollen Gehwbahn und Radweg ohne Niveauänderung und ohne Materialwechsel durchgehend geführt werden. Der Fuß- und Radverkehr auf der Hauptstraße behält dadurch seinen Vorrang auch gestalterisch bei.
 
 Der Kraftfahrzeugverkehr aus der Anwohnerstraße fährt über eine Anrampung auf das Niveau von Gehweg und Radweg hinauf und anschließend wieder hinunter. Dadurch wird die untergeordnete Bedeutung der Nebenstraße unmittelbar erkennbar. Gleichzeitig sinken die Fahrgeschwindigkeiten beim Ein- und Ausfahren deutlich.
 
