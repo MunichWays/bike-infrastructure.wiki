@@ -1,6 +1,10 @@
 
 # Fuß- und Radverkehr konsequent trennen
 
+<p align="center">
+<img src="https://www.munichways.de/img/infra/Gemeinsame Wege klar markieren.png" height="400">
+</p>
+
 **Keine gemeinsamen Geh- und Radwege – klare Trennung statt unnötiger Konflikte.**
 
 Fuß- und Radverkehr haben unterschiedliche Geschwindigkeiten und Bedürfnisse. Werden beide Verkehrsarten auf derselben Fläche geführt, entstehen vermeidbare Konflikte. Besonders betroffen sind Kinder, ältere Menschen und Menschen mit Behinderungen.
