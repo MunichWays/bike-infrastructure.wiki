@@ -108,3 +108,7 @@ Wo dies nicht kurzfristig möglich ist, sollten einfache optische Markierungen a
 **Sofort markieren, langfristig baulich trennen.**
 
 Die Verbesserung bestehender Infrastruktur darf nicht daran scheitern, dass eine umfassende Neuplanung Jahre dauert.
+
+## Links
+- Karte: https://www.munichways.de/karte-vom-fussverkehr-getrennt
+- Beitrag: https://www.munichways.de/umsetzung/#markierungen
